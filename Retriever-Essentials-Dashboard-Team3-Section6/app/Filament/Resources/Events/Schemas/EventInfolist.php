@@ -24,7 +24,7 @@ class EventInfolist
                     ->columnSpanFull(),
                 TextEntry::make('event_date')
                     ->dateTime(),
-                TextEntry::make('locaton')
+                TextEntry::make('location')
                     ->placeholder('-'),
                 TextEntry::make('attendance')
                     ->numeric()

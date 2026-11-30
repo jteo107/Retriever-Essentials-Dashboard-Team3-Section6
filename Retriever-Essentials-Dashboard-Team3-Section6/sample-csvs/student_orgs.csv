@@ -1,0 +1,41 @@
+OrgID,name,email,attendance,department
+ORG-001,"Chess Club",chess.club@example.com,21,Engineering
+ORG-002,"Robotics Club",robotics.club@example.com,53,Engineering
+ORG-003,"Film Society",film.society@example.com,28,Athletics
+ORG-004,"Debate Team",debate.team@example.com,26,"Information Technology"
+ORG-005,"Hiking Club",hiking.club@example.com,155,Athletics
+ORG-006,"Photography Club",photography.club@example.com,128,Business
+ORG-007,"Ski & Snowboard Club",ski.snowboard.club@example.com,22,"Arts & Sciences"
+ORG-008,"Cooking Club",cooking.club@example.com,93,"Information Technology"
+ORG-009,"Anime Society",anime.society@example.com,47,"Information Technology"
+ORG-010,"Dance Team",dance.team@example.com,55,Business
+ORG-011,"Entrepreneurship Club",entrepreneurship.club@example.com,112,"Information Technology"
+ORG-012,"Volunteer Corps",volunteer.corps@example.com,66,Athletics
+ORG-013,"Astronomy Club",astronomy.club@example.com,,"Student Life"
+ORG-014,"Gaming Guild",gaming.guild@example.com,136,Athletics
+ORG-015,"Poetry Slam",poetry.slam@example.com,178,Athletics
+ORG-016,"Model UN",model.un@example.com,40,"Student Life"
+ORG-017,"Ultimate Frisbee",ultimate.frisbee@example.com,123,Business
+ORG-018,"Yoga Collective",yoga.collective@example.com,171,"Student Life"
+ORG-019,"Cybersecurity Club",cybersecurity.club@example.com,137,"Health Sciences"
+ORG-020,"Finance Association",finance.association@example.com,59,"Student Life"
+ORG-021,"Pre-Med Society",pre.med.society@example.com,183,Business
+ORG-022,"Women in Engineering",women.in.engineering@example.com,62,Business
+ORG-023,"Black Student Union",black.student.union@example.com,171,Business
+ORG-024,"Latinx Student Association",latinx.student.association@example.com,196,Engineering
+ORG-025,"Asian American Student Association",asian.american.student.association@example.com,75,"Health Sciences"
+ORG-026,"Society of Physics Students",society.of.physics.students@example.com,56,"Arts & Sciences"
+ORG-027,"Environmental Action",environmental.action@example.com,181,"Information Technology"
+ORG-028,"Habitat for Humanity",habitat.for.humanity@example.com,,"Student Life"
+ORG-029,"Rock Climbing Club",rock.climbing.club@example.com,10,"Health Sciences"
+ORG-030,"Jazz Ensemble",jazz.ensemble@example.com,82,Business
+ORG-031,"Theater Troupe",theater.troupe@example.com,52,"Health Sciences"
+ORG-032,"Esports Club",esports.club@example.com,79,"Information Technology"
+ORG-033,"Math Circle",math.circle@example.com,,"Information Technology"
+ORG-034,"Pre-Law Society",pre.law.society@example.com,,"Health Sciences"
+ORG-035,"Data Science Club",data.science.club@example.com,,Engineering
+ORG-036,"Fencing Club",fencing.club@example.com,71,Engineering
+ORG-037,"Board Game Society",board.game.society@example.com,173,"Student Life"
+ORG-038,"Campus Radio",campus.radio@example.com,77,Business
+ORG-039,"Mock Trial",mock.trial@example.com,197,Athletics
+ORG-040,"Sustainability Network",sustainability.network@example.com,133,Business

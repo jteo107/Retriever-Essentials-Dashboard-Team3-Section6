@@ -1,0 +1,151 @@
+name,event_id,description,event_date,location,attendance,studentOrg
+"Ski & Snowboard Club: Volunteer Day",EVT-0001,"Registration required, limited spots","2027-03-21 16:00:00","Science Hall 110",479,ORG-007
+"Dance Team: Fundraiser",EVT-0002,"Come early for the best seats","2027-01-18 19:00:00","Commons Lawn",216,ORG-010
+"Campus-wide Fundraiser",EVT-0003,"Bring a friend, new members welcome","2026-09-24 13:30:00","Auditorium B",375,
+"Astronomy Club: Social Night",EVT-0004,"Open to all students","2026-09-03 14:30:00","Engineering Building",140,ORG-013
+"Data Science Club: Study Session",EVT-0005,"Open to all students","2027-04-19 15:00:00","Commons Lawn",388,ORG-035
+"Cybersecurity Club: Showcase",EVT-0006,"Bring a friend, new members welcome","2026-11-18 15:00:00","Commons Lawn",,ORG-019
+"Black Student Union: Open House",EVT-0007,"Free food provided","2027-01-02 17:30:00","Dining Hall Patio",446,ORG-023
+"Environmental Action: Movie Night",EVT-0008,"Bring a friend, new members welcome","2026-12-28 20:30:00","Dining Hall Patio",370,ORG-027
+"Robotics Club: Workshop",EVT-0009,,"2026-09-12 16:30:00","Engineering Building",448,ORG-002
+"Campus Radio: Showcase",EVT-0010,"Free food provided","2027-01-28 14:00:00","Library Room 204",80,ORG-038
+"Ski & Snowboard Club: Meet & Greet",EVT-0011,"Open to all students","2026-10-09 11:30:00","Fine Arts Theater",318,ORG-007
+"Women in Engineering: Info Session",EVT-0012,,"2027-01-30 15:30:00","Student Union Atrium",123,ORG-022
+"Cybersecurity Club: Workshop",EVT-0013,"Open to all students","2026-12-24 12:00:00","Dining Hall Patio",283,ORG-019
+"Pre-Med Society: Info Session",EVT-0014,"Come early for the best seats","2026-10-26 16:00:00","Commons Lawn",39,ORG-021
+"Robotics Club: Movie Night",EVT-0015,"Registration required, limited spots","2027-02-01 20:00:00","Dining Hall Patio",,ORG-002
+"Campus-wide Workshop",EVT-0016,"Registration required, limited spots","2027-01-05 20:30:00","Fine Arts Theater",178,
+"Gaming Guild: Social Night",EVT-0017,"Open to all students","2026-12-24 15:30:00","University Center Ballroom",115,ORG-014
+"Environmental Action: Workshop",EVT-0018,"Come early for the best seats","2027-02-11 14:30:00","Student Union Atrium",445,ORG-027
+"Esports Club: Volunteer Day",EVT-0019,"Registration required, limited spots","2027-03-21 12:00:00","Student Union Atrium",280,ORG-032
+"Campus-wide Competition",EVT-0020,,"2027-03-25 16:30:00","Library Room 204",48,
+"Rock Climbing Club: Tournament",EVT-0021,"Registration required, limited spots","2027-01-25 11:00:00","Engineering Building",428,ORG-029
+"Volunteer Corps: Social Night",EVT-0022,"Registration required, limited spots","2026-09-05 16:30:00","Recreation Center Gym",444,ORG-012
+"Latinx Student Association: Open House",EVT-0023,"Free food provided","2027-03-11 15:00:00","University Center Ballroom",391,ORG-024
+"Yoga Collective: Guest Speaker",EVT-0024,,"2026-12-06 19:00:00","Science Hall 110",324,ORG-018
+"Habitat for Humanity: Social Night",EVT-0025,"Come early for the best seats","2026-10-30 14:30:00","Library Room 204",50,ORG-028
+"Society of Physics Students: Social Night",EVT-0026,"Free food provided","2026-10-19 17:00:00","Engineering Building",404,ORG-026
+"Society of Physics Students: Movie Night",EVT-0027,"Bring a friend, new members welcome","2027-03-03 18:00:00","Library Room 204",456,ORG-026
+"Debate Team: Open House",EVT-0028,"Open to all students","2027-03-20 12:00:00","Science Hall 110",312,ORG-004
+"Campus Radio: Meet & Greet",EVT-0029,"Free food provided","2027-03-28 14:30:00","Commons Lawn",485,ORG-038
+"Black Student Union: Info Session",EVT-0030,"Free food provided","2027-03-14 17:30:00","Science Hall 110",187,ORG-023
+"Ultimate Frisbee: Open House",EVT-0031,"Open to all students","2026-12-20 13:30:00","Science Hall 110",160,ORG-017
+"Astronomy Club: Fundraiser",EVT-0032,"Free food provided","2026-10-06 17:00:00","Recreation Center Gym",153,ORG-013
+"Robotics Club: Info Session",EVT-0033,"Open to all students","2027-03-08 16:00:00","University Center Ballroom",241,ORG-002
+"Astronomy Club: Open House",EVT-0034,"Come early for the best seats","2026-09-06 16:30:00","Dining Hall Patio",322,ORG-013
+"Campus-wide Meet & Greet",EVT-0035,"Free food provided","2026-12-21 11:30:00","Engineering Building",133,
+"Yoga Collective: Guest Speaker",EVT-0036,"Come early for the best seats","2027-01-10 19:30:00","University Center Ballroom",244,ORG-018
+"Anime Society: Social Night",EVT-0037,"Free food provided","2026-11-11 19:30:00","Science Hall 110",227,ORG-009
+"Women in Engineering: Movie Night",EVT-0038,"Come early for the best seats","2026-11-22 12:00:00","Auditorium B",390,ORG-022
+"Mock Trial: Competition",EVT-0039,"Bring a friend, new members welcome","2027-01-05 16:00:00","Student Union Atrium",,ORG-039
+"Women in Engineering: Study Session",EVT-0040,"Registration required, limited spots","2026-10-09 12:30:00","Science Hall 110",400,ORG-022
+"Women in Engineering: Competition",EVT-0041,"Light refreshments, snacks, and drinks","2026-12-06 14:00:00","University Center Ballroom",154,ORG-022
+"Debate Team: Showcase",EVT-0042,"Registration required, limited spots","2026-11-21 19:00:00","Auditorium B",481,ORG-004
+"Astronomy Club: Info Session",EVT-0043,"Open to all students","2026-12-08 13:00:00","Library Room 204",394,ORG-013
+"Astronomy Club: Showcase",EVT-0044,"Bring a friend, new members welcome","2026-12-04 11:30:00","Auditorium B",410,ORG-013
+"Rock Climbing Club: Showcase",EVT-0045,,"2026-09-24 11:00:00","Student Union Atrium",349,ORG-029
+"Ski & Snowboard Club: Tournament",EVT-0046,,"2027-01-06 17:00:00","Dining Hall Patio",325,ORG-007
+"Anime Society: Study Session",EVT-0047,"Open to all students","2026-12-31 11:00:00","Commons Lawn",40,ORG-009
+"Rock Climbing Club: Showcase",EVT-0048,,"2026-10-14 20:00:00","University Center Ballroom",,ORG-029
+"Jazz Ensemble: Social Night",EVT-0049,,"2026-10-02 20:00:00","Dining Hall Patio",51,ORG-030
+"Latinx Student Association: Panel Discussion",EVT-0050,"Registration required, limited spots","2026-10-03 18:30:00","Science Hall 110",466,ORG-024
+"Campus-wide Social Night",EVT-0051,"Free food provided","2026-12-28 16:00:00","Engineering Building",442,
+"Pre-Med Society: Meet & Greet",EVT-0052,"Free food provided","2027-01-05 12:30:00","Dining Hall Patio",421,ORG-021
+"Campus-wide Tournament",EVT-0053,"Come early for the best seats","2027-03-07 20:00:00","Recreation Center Gym",490,
+"Math Circle: Info Session",EVT-0054,"Come early for the best seats","2027-01-13 18:30:00","University Center Ballroom",206,ORG-033
+"Debate Team: Study Session",EVT-0055,"Open to all students","2026-11-02 18:30:00","University Center Ballroom",163,ORG-004
+"Women in Engineering: Workshop",EVT-0056,"Bring a friend, new members welcome","2027-02-04 20:00:00","Dining Hall Patio",281,ORG-022
+"Esports Club: Fundraiser",EVT-0057,"Light refreshments, snacks, and drinks","2026-09-18 20:30:00","Science Hall 110",452,ORG-032
+"Esports Club: Movie Night",EVT-0058,"Bring a friend, new members welcome","2026-12-28 13:00:00","Library Room 204",411,ORG-032
+"Ski & Snowboard Club: Movie Night",EVT-0059,"Light refreshments, snacks, and drinks","2026-12-25 12:30:00","Dining Hall Patio",135,ORG-007
+"Esports Club: Info Session",EVT-0060,"Light refreshments, snacks, and drinks","2026-10-09 19:30:00","Dining Hall Patio",182,ORG-032
+"Yoga Collective: Social Night",EVT-0061,"Come early for the best seats","2027-04-28 18:00:00","Engineering Building",,ORG-018
+"Campus Radio: Meet & Greet",EVT-0062,"Light refreshments, snacks, and drinks","2027-01-31 11:30:00","Engineering Building",,ORG-038
+"Society of Physics Students: Competition",EVT-0063,"Light refreshments, snacks, and drinks","2027-01-05 11:00:00","Recreation Center Gym",62,ORG-026
+"Film Society: Workshop",EVT-0064,"Free food provided","2027-03-23 20:00:00","Student Union Atrium",475,ORG-003
+"Cybersecurity Club: Social Night",EVT-0065,"Registration required, limited spots","2027-03-27 20:00:00","Dining Hall Patio",258,ORG-019
+"Campus-wide Meet & Greet",EVT-0066,"Open to all students","2027-03-31 19:30:00","Library Room 204",291,
+"Environmental Action: Movie Night",EVT-0067,,"2027-01-31 17:00:00","University Center Ballroom",480,ORG-027
+"Sustainability Network: Info Session",EVT-0068,"Light refreshments, snacks, and drinks","2026-11-22 20:00:00","Science Hall 110",145,ORG-040
+"Yoga Collective: Showcase",EVT-0069,"Come early for the best seats","2026-11-14 12:00:00","University Center Ballroom",481,ORG-018
+"Astronomy Club: Info Session",EVT-0070,"Open to all students","2027-03-03 20:30:00","University Center Ballroom",486,ORG-013
+"Women in Engineering: Meet & Greet",EVT-0071,"Free food provided","2027-04-01 19:00:00","Dining Hall Patio",150,ORG-022
+"Chess Club: Guest Speaker",EVT-0072,"Registration required, limited spots","2026-12-24 11:00:00","Auditorium B",244,ORG-001
+"Debate Team: Open House",EVT-0073,"Free food provided","2027-01-26 19:30:00","Dining Hall Patio",59,ORG-004
+"Yoga Collective: Fundraiser",EVT-0074,"Come early for the best seats","2027-01-25 14:30:00","Science Hall 110",277,ORG-018
+"Data Science Club: Showcase",EVT-0075,"Light refreshments, snacks, and drinks","2027-01-28 15:30:00","Fine Arts Theater",409,ORG-035
+"Black Student Union: Tournament",EVT-0076,"Come early for the best seats","2027-02-11 12:30:00","Fine Arts Theater",423,ORG-023
+"Astronomy Club: Showcase",EVT-0077,"Light refreshments, snacks, and drinks","2027-03-31 16:00:00","Library Room 204",145,ORG-013
+"Women in Engineering: Competition",EVT-0078,"Free food provided","2026-09-13 17:00:00","Fine Arts Theater",273,ORG-022
+"Theater Troupe: Study Session",EVT-0079,"Open to all students","2027-03-06 16:30:00","Commons Lawn",73,ORG-031
+"Women in Engineering: Tournament",EVT-0080,"Come early for the best seats","2027-01-10 14:00:00","Dining Hall Patio",75,ORG-022
+"Cooking Club: Social Night",EVT-0081,"Come early for the best seats","2026-09-13 19:00:00","University Center Ballroom",133,ORG-008
+"Fencing Club: Panel Discussion",EVT-0082,"Light refreshments, snacks, and drinks","2026-09-26 15:30:00","Student Union Atrium",302,ORG-036
+"Poetry Slam: Tournament",EVT-0083,"Bring a friend, new members welcome","2026-12-20 15:30:00","Recreation Center Gym",402,ORG-015
+"Photography Club: Guest Speaker",EVT-0084,"Bring a friend, new members welcome","2026-11-08 19:00:00","Student Union Atrium",412,ORG-006
+"Latinx Student Association: Showcase",EVT-0085,"Come early for the best seats","2026-12-22 16:30:00","University Center Ballroom",44,ORG-024
+"Math Circle: Info Session",EVT-0086,"Open to all students","2027-01-23 12:00:00","Commons Lawn",58,ORG-033
+"Debate Team: Guest Speaker",EVT-0087,"Come early for the best seats","2027-02-22 14:30:00","Library Room 204",213,ORG-004
+"Rock Climbing Club: Open House",EVT-0088,"Open to all students","2026-09-29 12:00:00","Science Hall 110",308,ORG-029
+"Campus-wide Study Session",EVT-0089,"Bring a friend, new members welcome","2027-04-15 16:00:00","Fine Arts Theater",483,
+"Anime Society: Showcase",EVT-0090,"Registration required, limited spots","2027-04-12 17:30:00","Library Room 204",113,ORG-009
+"Debate Team: Showcase",EVT-0091,"Light refreshments, snacks, and drinks","2027-02-01 16:30:00","Science Hall 110",48,ORG-004
+"Model UN: Workshop",EVT-0092,"Registration required, limited spots","2026-09-24 18:30:00","Commons Lawn",415,ORG-016
+"Ski & Snowboard Club: Fundraiser",EVT-0093,"Open to all students","2026-12-19 19:30:00","Commons Lawn",392,ORG-007
+"Fencing Club: Panel Discussion",EVT-0094,"Free food provided","2026-11-20 11:30:00","Engineering Building",444,ORG-036
+"Pre-Med Society: Guest Speaker",EVT-0095,"Bring a friend, new members welcome","2027-01-19 14:30:00","Fine Arts Theater",,ORG-021
+"Board Game Society: Volunteer Day",EVT-0096,,"2026-11-28 14:00:00","Student Union Atrium",297,ORG-037
+"Campus-wide Panel Discussion",EVT-0097,"Bring a friend, new members welcome","2027-04-20 17:00:00","University Center Ballroom",487,
+"Dance Team: Tournament",EVT-0098,"Free food provided","2027-02-04 20:00:00","Auditorium B",321,ORG-010
+"Black Student Union: Study Session",EVT-0099,,"2027-03-02 19:00:00","Library Room 204",102,ORG-023
+"Cooking Club: Competition",EVT-0100,"Bring a friend, new members welcome","2027-04-27 13:00:00","Science Hall 110",99,ORG-008
+"Habitat for Humanity: Tournament",EVT-0101,"Bring a friend, new members welcome","2027-03-06 14:30:00","University Center Ballroom",404,ORG-028
+"Pre-Law Society: Workshop",EVT-0102,"Come early for the best seats","2026-10-30 14:30:00","Fine Arts Theater",352,ORG-034
+"Campus-wide Info Session",EVT-0103,"Light refreshments, snacks, and drinks","2026-10-08 15:00:00","Library Room 204",325,
+"Environmental Action: Open House",EVT-0104,"Open to all students","2026-09-11 20:00:00","Commons Lawn",217,ORG-027
+"Math Circle: Showcase",EVT-0105,"Registration required, limited spots","2026-09-07 15:30:00","Commons Lawn",281,ORG-033
+"Mock Trial: Showcase",EVT-0106,"Registration required, limited spots","2026-11-22 11:00:00","Auditorium B",208,ORG-039
+"Volunteer Corps: Fundraiser",EVT-0107,"Light refreshments, snacks, and drinks","2026-09-23 17:30:00","Commons Lawn",434,ORG-012
+"Fencing Club: Study Session",EVT-0108,"Come early for the best seats","2026-10-06 12:00:00","Science Hall 110",426,ORG-036
+"Volunteer Corps: Tournament",EVT-0109,"Bring a friend, new members welcome","2026-12-03 11:30:00","Recreation Center Gym",348,ORG-012
+"Mock Trial: Movie Night",EVT-0110,,"2027-02-17 13:30:00","University Center Ballroom",298,ORG-039
+"Model UN: Info Session",EVT-0111,"Free food provided","2027-03-13 16:30:00","Dining Hall Patio",118,ORG-016
+"Habitat for Humanity: Workshop",EVT-0112,"Open to all students","2027-04-19 16:00:00","Library Room 204",161,ORG-028
+"Cybersecurity Club: Study Session",EVT-0113,"Open to all students","2027-03-09 12:00:00","Engineering Building",155,ORG-019
+"Ultimate Frisbee: Tournament",EVT-0114,"Free food provided","2027-04-25 14:00:00","Recreation Center Gym",342,ORG-017
+"Data Science Club: Meet & Greet",EVT-0115,"Open to all students","2027-01-14 13:00:00","University Center Ballroom",401,ORG-035
+"Astronomy Club: Volunteer Day",EVT-0116,"Bring a friend, new members welcome","2026-12-31 16:30:00","Engineering Building",,ORG-013
+"Asian American Student Association: Competition",EVT-0117,"Free food provided","2027-01-29 12:00:00","Commons Lawn",222,ORG-025
+"Math Circle: Info Session",EVT-0118,"Bring a friend, new members welcome","2027-01-20 15:30:00","Dining Hall Patio",394,ORG-033
+"Debate Team: Volunteer Day",EVT-0119,"Light refreshments, snacks, and drinks","2027-02-18 20:00:00","Auditorium B",372,ORG-004
+"Campus-wide Info Session",EVT-0120,"Open to all students","2027-02-02 16:30:00","Student Union Atrium",263,
+"Women in Engineering: Competition",EVT-0121,"Come early for the best seats","2026-11-22 14:30:00","Engineering Building",170,ORG-022
+"Ultimate Frisbee: Info Session",EVT-0122,"Open to all students","2027-04-01 17:30:00","Fine Arts Theater",338,ORG-017
+"Pre-Med Society: Tournament",EVT-0123,,"2027-02-04 14:30:00","Commons Lawn",137,ORG-021
+"Debate Team: Competition",EVT-0124,"Registration required, limited spots","2027-01-19 12:00:00","Library Room 204",101,ORG-004
+"Campus-wide Competition",EVT-0125,"Bring a friend, new members welcome","2026-12-13 12:30:00","Dining Hall Patio",473,
+"Cooking Club: Workshop",EVT-0126,"Bring a friend, new members welcome","2027-03-19 14:00:00","University Center Ballroom",59,ORG-008
+"Fencing Club: Open House",EVT-0127,"Free food provided","2027-03-28 12:00:00","Science Hall 110",18,ORG-036
+"Board Game Society: Open House",EVT-0128,,"2026-11-14 13:30:00","Commons Lawn",,ORG-037
+"Jazz Ensemble: Tournament",EVT-0129,"Registration required, limited spots","2026-10-12 19:00:00","Auditorium B",187,ORG-030
+"Fencing Club: Meet & Greet",EVT-0130,"Come early for the best seats","2026-11-06 14:00:00","Commons Lawn",155,ORG-036
+"Cooking Club: Movie Night",EVT-0131,"Open to all students","2026-11-05 17:00:00","Fine Arts Theater",,ORG-008
+"Campus-wide Movie Night",EVT-0132,"Registration required, limited spots","2026-12-18 20:30:00","Recreation Center Gym",197,
+"Women in Engineering: Study Session",EVT-0133,"Light refreshments, snacks, and drinks","2027-01-31 19:00:00","Recreation Center Gym",343,ORG-022
+"Theater Troupe: Workshop",EVT-0134,"Bring a friend, new members welcome","2027-02-04 16:30:00","Auditorium B",277,ORG-031
+"Asian American Student Association: Info Session",EVT-0135,"Bring a friend, new members welcome","2027-02-23 18:30:00","University Center Ballroom",252,ORG-025
+"Hiking Club: Showcase",EVT-0136,"Open to all students","2026-11-30 13:00:00","Fine Arts Theater",385,ORG-005
+"Robotics Club: Fundraiser",EVT-0137,"Free food provided","2026-11-20 11:30:00","Auditorium B",347,ORG-002
+"Rock Climbing Club: Fundraiser",EVT-0138,"Light refreshments, snacks, and drinks","2026-12-09 12:00:00","Recreation Center Gym",,ORG-029
+"Hiking Club: Social Night",EVT-0139,,"2026-12-06 12:00:00","Commons Lawn",,ORG-005
+"Gaming Guild: Workshop",EVT-0140,"Come early for the best seats","2027-02-25 15:30:00","Science Hall 110",339,ORG-014
+"Robotics Club: Showcase",EVT-0141,"Free food provided","2026-09-30 18:00:00","Engineering Building",334,ORG-002
+"Finance Association: Competition",EVT-0142,"Registration required, limited spots","2026-12-22 17:30:00","Commons Lawn",241,ORG-020
+"Latinx Student Association: Movie Night",EVT-0143,"Open to all students","2027-01-31 13:30:00","Student Union Atrium",34,ORG-024
+"Cybersecurity Club: Workshop",EVT-0144,,"2027-02-12 15:00:00","University Center Ballroom",349,ORG-019
+"Photography Club: Fundraiser",EVT-0145,"Light refreshments, snacks, and drinks","2027-02-17 16:00:00","Auditorium B",474,ORG-006
+"Anime Society: Study Session",EVT-0146,"Open to all students","2027-04-13 15:30:00","Commons Lawn",305,ORG-009
+"Yoga Collective: Tournament",EVT-0147,"Registration required, limited spots","2026-11-19 15:00:00","Science Hall 110",263,ORG-018
+"Habitat for Humanity: Meet & Greet",EVT-0148,"Come early for the best seats","2026-09-30 16:00:00","Fine Arts Theater",,ORG-028
+"Astronomy Club: Competition",EVT-0149,"Free food provided","2026-10-23 18:00:00","Fine Arts Theater",378,ORG-013
+"Photography Club: Tournament",EVT-0150,"Free food provided","2026-09-03 20:30:00","Dining Hall Patio",177,ORG-006
