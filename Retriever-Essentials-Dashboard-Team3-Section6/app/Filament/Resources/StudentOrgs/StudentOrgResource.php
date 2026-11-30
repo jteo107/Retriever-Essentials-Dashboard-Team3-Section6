@@ -22,7 +22,7 @@ class StudentOrgResource extends Resource
 {
     protected static ?string $model = StudentOrg::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBuildingLibrary;
 
     protected static ?string $recordTitleAttribute = 'name';
 

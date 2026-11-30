@@ -10,7 +10,7 @@ class StudentOrgMembersChart extends ChartWidget
 {
     use ExportsChart;
 
-    protected static ?int $sort = 1;
+    protected static ?int $sort = 5;
 
     protected int|string|array $columnSpan = 'full';
 
