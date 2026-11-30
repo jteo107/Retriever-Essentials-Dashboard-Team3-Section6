@@ -38,6 +38,13 @@ class StudentOrgsTable
                     ->sortable(),
                 TextColumn::make('department')
                     ->searchable(),
+                TextColumn::make('budget')
+                    ->sortable()
+                    ->label('Total Budget'),
+                TextColumn::make('remaining_budget')
+                    ->sortable()
+                    ->label('Remaining Budget')
+                    ->money('USD'),
             ])
             ->filters([
                 //

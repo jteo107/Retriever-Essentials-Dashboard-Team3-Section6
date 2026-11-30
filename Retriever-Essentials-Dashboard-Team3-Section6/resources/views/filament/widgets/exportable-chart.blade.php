@@ -20,7 +20,8 @@
             ctx.drawImage(source, 0, 0)
 
             const link = document.createElement('a')
-            link.download = @js($this->getExportFilename() . '.png')
+            {{-- The semicolon matters: PHP swallows the line break after @js(...), joining it to the next line. --}}
+            link.download = @js($this->getExportFilename() . '.png');
             link.href = copy.toDataURL('image/png')
             link.click()
         },

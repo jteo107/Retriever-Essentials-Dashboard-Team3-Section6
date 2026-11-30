@@ -20,7 +20,7 @@ class OfficeResource extends Resource
 {
     protected static ?string $model = Office::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBuildingOffice2;
 
     protected static ?string $recordTitleAttribute = 'Office';
 
@@ -43,6 +43,17 @@ class OfficeResource extends Resource
     {
         return [
             //
+        ];
+    }
+
+    public static function getWidgets(): array
+    {
+        return [
+            OfficeCount::class,
+            TotalRemainingBudget::class,
+            TotalInitialBudget::class,
+            TotalBudgetSpent::class,
+            OfficeStatsOverview::class,
         ];
     }
 

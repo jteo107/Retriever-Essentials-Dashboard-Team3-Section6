@@ -17,12 +17,13 @@ use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
 use App\Filament\Resources\StudentOrgs\RelationManagers\StudentsRelationManager;
 use App\Filament\Resources\Students\Widgets\StudentStatsOverview;
+use App\Filament\Resources\StudentOrgs\Widgets\StudentOrgBudgetOverview;
 
 class StudentOrgResource extends Resource
 {
     protected static ?string $model = StudentOrg::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBuildingLibrary;
 
     protected static ?string $recordTitleAttribute = 'name';
 
@@ -62,6 +63,7 @@ class StudentOrgResource extends Resource
     {
         return [
             StudentStatsOverview::class,
+            StudentOrgBudgetOverview::class,
         ];
     }
 }
