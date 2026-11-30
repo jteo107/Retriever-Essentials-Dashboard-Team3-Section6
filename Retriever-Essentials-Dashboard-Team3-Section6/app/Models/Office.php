@@ -13,6 +13,9 @@ class Office extends Model
         'office_id',
         'email',
         'office_head',
+        'budget',
+        'remaining_budget',
+        'spent',
     ];
 
     protected $casts = [
@@ -20,5 +23,8 @@ class Office extends Model
         'office_id' => 'string',
         'email' => 'string',
         'office_head' => 'string',
+        'budget' => 'decimal:2',
+        'remaining_budget' => 'decimal:2',
+        'spent' => 'decimal:2',
     ];
 }

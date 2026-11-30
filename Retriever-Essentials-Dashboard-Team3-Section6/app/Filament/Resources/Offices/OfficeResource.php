@@ -46,6 +46,17 @@ class OfficeResource extends Resource
         ];
     }
 
+    public static function getWidgets(): array
+    {
+        return [
+            OfficeCount::class,
+            TotalRemainingBudget::class,
+            TotalInitialBudget::class,
+            TotalBudgetSpent::class,
+            OfficeStatsOverview::class,
+        ];
+    }
+
     public static function getPages(): array
     {
         return [

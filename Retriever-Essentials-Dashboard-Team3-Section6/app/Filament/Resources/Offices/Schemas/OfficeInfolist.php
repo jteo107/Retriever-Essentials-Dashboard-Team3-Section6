@@ -19,6 +19,13 @@ class OfficeInfolist
                     ->label('Email Address'),
                 TextEntry::make('office_head')
                     ->label('Head of Office'),
+                TextEntry::make('budget')
+                    ->prefix('$')
+                    ->label('Total Budget'),
+                TextEntry::make('remaining_budget')
+                    ->label('Remaining Budget')
+                    ->prefix('$')
+                    ->money('USD'),
             ]);
     }
 }
