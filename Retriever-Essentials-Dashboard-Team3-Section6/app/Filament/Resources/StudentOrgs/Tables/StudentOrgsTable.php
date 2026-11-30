@@ -45,6 +45,15 @@ class StudentOrgsTable
                     ->searchable()
                     ->wrap()
                     ->toggleable(),
+                TextColumn::make('budget')
+                    ->sortable()
+                    ->label('Total Budget')
+                    ->toggleable(),
+                TextColumn::make('remaining_budget')
+                    ->sortable()
+                    ->label('Remaining Budget')
+                    ->money('USD')
+                    ->toggleable(),
             ])
             ->filters([
                 //

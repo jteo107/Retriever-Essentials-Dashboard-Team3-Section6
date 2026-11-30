@@ -36,7 +36,7 @@ class EventsTable
                     ->dateTime()
                     ->sortable()
                     ->toggleable(),
-                TextColumn::make('locaton')
+                TextColumn::make('location')
                     ->label('Location')
                     ->searchable()
                     ->toggleable(isToggledHiddenByDefault: true),

@@ -17,6 +17,7 @@ use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
 use App\Filament\Resources\StudentOrgs\RelationManagers\StudentsRelationManager;
 use App\Filament\Resources\Students\Widgets\StudentStatsOverview;
+use App\Filament\Resources\StudentOrgs\Widgets\StudentOrgBudgetOverview;
 
 class StudentOrgResource extends Resource
 {
@@ -62,6 +63,7 @@ class StudentOrgResource extends Resource
     {
         return [
             StudentStatsOverview::class,
+            StudentOrgBudgetOverview::class,
         ];
     }
 }

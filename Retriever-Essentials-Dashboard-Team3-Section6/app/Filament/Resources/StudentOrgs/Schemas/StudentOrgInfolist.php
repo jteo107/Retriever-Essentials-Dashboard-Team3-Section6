@@ -28,6 +28,13 @@ class StudentOrgInfolist
                     ->placeholder('-'),
                 TextEntry::make('department')
                     ->placeholder('-'),
+                TextEntry::make('budget')
+                    ->prefix('$')
+                    ->label('Total Budget'),
+                TextEntry::make('remaining_budget')
+                    ->label('Remaining Budget')
+                    ->prefix('$')
+                    ->money('USD'),
             ]);
     }
 }

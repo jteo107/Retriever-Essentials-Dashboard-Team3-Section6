@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->timestamps();
             $table->string('name');
-            $table->string('office_id');
+            $table->string('office_id')->unique();
             $table->string('email');
             $table->string('office_head');
         });

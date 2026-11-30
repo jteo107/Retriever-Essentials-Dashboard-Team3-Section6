@@ -22,7 +22,7 @@ class EventForm
                     ->columnSpanFull(),
                 DateTimePicker::make('event_date')
                     ->required(),
-                TextInput::make('locaton'),
+                TextInput::make('location'),
                 TextInput::make('attendance')
                     ->numeric(),
                 Select::make('student_org_id')
