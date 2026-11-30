@@ -15,6 +15,7 @@ return new class extends Migration
         Schema::create('services', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
+            $table->string('service_id')->unique();
             $table->string('name');
             $table->string('category');
             $table->unsignedInteger('students_served');
