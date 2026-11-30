@@ -15,28 +15,26 @@ class StudentOrgImporter extends Importer
     public static function getColumns(): array
     {
         return [
+            ImportColumn::make('OrgID')
+                ->requiredMapping()
+                ->rules(['required', 'max:255']),
             ImportColumn::make('name')
                 ->requiredMapping()
                 ->rules(['required', 'max:255']),
             ImportColumn::make('email')
                 ->requiredMapping()
                 ->rules(['required', 'email', 'max:255']),
-            ImportColumn::make('OrgID')
-                ->requiredMapping()
-                ->rules(['required', 'max:255']),
             ImportColumn::make('attendance')
                 ->numeric()
-                ->rules(['integer']),
+                ->rules(['nullable', 'integer', 'min:0']),
             ImportColumn::make('department')
-                ->rules(['max:255']),
+                ->rules(['nullable', 'max:255']),
         ];
     }
 
     public function resolveRecord(): StudentOrg
     {
-        return StudentOrg::firstOrNew([
-            'OrgID' => $this->data['OrgID'],
-        ]);
+        return StudentOrg::firstOrNew(['OrgID' => $this->data['OrgID']]);
     }
 
     public static function getCompletedNotificationBody(Import $import): string

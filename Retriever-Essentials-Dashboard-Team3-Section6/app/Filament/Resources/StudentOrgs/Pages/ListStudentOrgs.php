@@ -2,10 +2,11 @@
 
 namespace App\Filament\Resources\StudentOrgs\Pages;
 
+use App\Filament\Imports\StudentOrgImporter;
 use App\Filament\Resources\StudentOrgs\StudentOrgResource;
 use Filament\Actions\CreateAction;
+use Filament\Actions\ImportAction;
 use Filament\Resources\Pages\ListRecords;
-use App\Filament\Resources\Students\Widgets\StudentStatsOverview;
 
 class ListStudentOrgs extends ListRecords
 {
@@ -14,13 +15,9 @@ class ListStudentOrgs extends ListRecords
     protected function getHeaderActions(): array
     {
         return [
+            ImportAction::make()
+                ->importer(StudentOrgImporter::class),
             CreateAction::make(),
-        ];
-    }
-    protected function getHeaderWidgets(): array
-    {
-        return [
-            StudentStatsOverview::class,
         ];
     }
 }

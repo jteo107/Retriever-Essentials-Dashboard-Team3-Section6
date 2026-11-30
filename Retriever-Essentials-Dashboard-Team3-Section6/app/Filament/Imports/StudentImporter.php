@@ -3,6 +3,7 @@
 namespace App\Filament\Imports;
 
 use App\Models\Student;
+use App\Models\StudentOrg;
 use Filament\Actions\Imports\ImportColumn;
 use Filament\Actions\Imports\Importer;
 use Filament\Actions\Imports\Models\Import;
@@ -15,27 +16,27 @@ class StudentImporter extends Importer
     public static function getColumns(): array
     {
         return [
+            ImportColumn::make('studentID')
+                ->requiredMapping()
+                ->rules(['required', 'max:255']),
             ImportColumn::make('name')
                 ->requiredMapping()
                 ->rules(['required', 'max:255']),
             ImportColumn::make('email')
                 ->requiredMapping()
                 ->rules(['required', 'email', 'max:255']),
-            ImportColumn::make('studentID')
-                ->requiredMapping()
-                ->rules(['required', 'max:255']),
             ImportColumn::make('ethnicity')
-                ->rules(['max:255']),
+                ->rules(['nullable', 'max:255']),
             ImportColumn::make('race')
-                ->rules(['max:255']),
+                ->rules(['nullable', 'max:255']),
             ImportColumn::make('age')
                 ->numeric()
-                ->rules(['integer']),
+                ->rules(['nullable', 'integer', 'min:0', 'max:255']),
             ImportColumn::make('major')
-                ->rules(['max:255']),
+                ->rules(['nullable', 'max:255']),
             ImportColumn::make('transfer_status')
                 ->boolean()
-                ->rules(['boolean']),
+                ->rules(['nullable', 'boolean']),
             ImportColumn::make('first_gen')
                 ->requiredMapping()
                 ->boolean()
@@ -47,14 +48,31 @@ class StudentImporter extends Importer
             ImportColumn::make('student_class')
                 ->requiredMapping()
                 ->rules(['required', 'max:255']),
+            ImportColumn::make('organizations')
+                ->fillRecordUsing(fn () => null) // not a real column; handled in afterSave()
+                ->rules(['nullable']),
         ];
     }
 
     public function resolveRecord(): Student
     {
-        return Student::firstOrNew([
-            'studentID' => $this->data['studentID'],
-        ]);
+        return Student::firstOrNew(['studentID' => $this->data['studentID']]);
+    }
+
+    protected function afterSave(): void
+    {
+        $orgIds = collect(explode(',', $this->originalData['organizations'] ?? ''))
+            ->map(fn ($id) => trim($id))
+            ->filter()
+            ->all();
+
+        if ($orgIds === []) {
+            return;
+        }
+
+        $this->record->studentOrgs()->syncWithoutDetaching(
+            StudentOrg::whereIn('OrgID', $orgIds)->pluck('id')
+        );
     }
 
     public static function getCompletedNotificationBody(Import $import): string

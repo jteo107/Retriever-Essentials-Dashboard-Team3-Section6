@@ -1,0 +1,301 @@
+studentID,name,email,ethnicity,race,age,major,transfer_status,first_gen,international,student_class,organizations
+STU-00001,"Jordan Foster",jordan.foster1@example.com,,White,34,Physics,0,0,0,Freshman,"ORG-003,ORG-009"
+STU-00002,"Kevin Singh",kevin.singh2@example.com,"Not Hispanic or Latino","Two or More Races",29,Biology,0,0,1,Senior,"ORG-033,ORG-026,ORG-008"
+STU-00003,"Jamal Chen",jamal.chen3@example.com,"Not Hispanic or Latino","Two or More Races",24,Physics,0,0,0,Freshman,ORG-005
+STU-00004,"Carlos Reyes",carlos.reyes4@example.com,"Hispanic or Latino",Asian,18,Sociology,1,0,0,Senior,"ORG-036,ORG-039,ORG-026,ORG-033"
+STU-00005,"Jamal Webb",jamal.webb5@example.com,"Hispanic or Latino",Asian,27,"Information Systems",1,0,0,Junior,ORG-005
+STU-00006,"Leila Hughes",leila.hughes6@example.com,"Hispanic or Latino",White,31,Nursing,0,0,0,Senior,
+STU-00007,"Mei Young",mei.young7@example.com,,"Two or More Races",18,Nursing,0,0,0,Senior,"ORG-036,ORG-017,ORG-019,ORG-033"
+STU-00008,"Emma Patel",emma.patel8@example.com,"Not Hispanic or Latino",Asian,31,"Computer Science",0,0,0,Sophomore,"ORG-003,ORG-038,ORG-023"
+STU-00009,"Zoe Lewis",zoe.lewis9@example.com,"Not Hispanic or Latino","Black or African American",17,Sociology,1,0,0,Senior,"ORG-012,ORG-004"
+STU-00010,"Joy Reyes",joy.reyes10@example.com,"Not Hispanic or Latino",,34,"Information Systems",0,0,0,Freshman,"ORG-030,ORG-023"
+STU-00011,"Rosa Diaz",rosa.diaz11@example.com,"Hispanic or Latino",White,28,Art,1,0,0,Sophomore,"ORG-007,ORG-006"
+STU-00012,"Hannah Lewis",hannah.lewis12@example.com,"Not Hispanic or Latino","Two or More Races",35,Psychology,1,1,0,Senior,ORG-012
+STU-00013,"Liam Clark",liam.clark13@example.com,"Hispanic or Latino","Black or African American",,"Business Administration",0,1,0,Junior,"ORG-020,ORG-018"
+STU-00014,"Ben Wilson",ben.wilson14@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",26,Economics,0,1,0,Sophomore,"ORG-007,ORG-002,ORG-028"
+STU-00015,"Ivy Tran",ivy.tran15@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",35,Chemistry,0,1,0,Sophomore,"ORG-026,ORG-025,ORG-027,ORG-040"
+STU-00016,"Marcus Hall",marcus.hall16@example.com,,,29,Biology,0,0,0,Graduate,"ORG-039,ORG-010,ORG-032,ORG-023"
+STU-00017,"Andre Evans",andre.evans17@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",34,Art,0,0,0,Freshman,
+STU-00018,"Ben Moore",ben.moore18@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",18,Physics,0,0,0,Freshman,"ORG-004,ORG-028,ORG-011,ORG-023"
+STU-00019,"Samir Adams",samir.adams19@example.com,"Hispanic or Latino",,23,Economics,0,0,0,Junior,ORG-036
+STU-00020,"Ella Moore",ella.moore20@example.com,,"American Indian or Alaska Native",21,"Business Administration",0,0,0,Junior,ORG-021
+STU-00021,"Lucas Clark",lucas.clark21@example.com,"Not Hispanic or Latino","Black or African American",25,Mathematics,0,1,0,Graduate,"ORG-005,ORG-021,ORG-024,ORG-001"
+STU-00022,"Jamal Moore",jamal.moore22@example.com,"Not Hispanic or Latino",Asian,22,Chemistry,0,1,0,Freshman,
+STU-00023,"Jordan Patel",jordan.patel23@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",26,Nursing,0,0,0,Sophomore,ORG-017
+STU-00024,"Samir Rivera",samir.rivera24@example.com,,"Black or African American",,"Computer Science",0,0,0,Sophomore,ORG-007
+STU-00025,"Diego Lee",diego.lee25@example.com,"Not Hispanic or Latino","Black or African American",22,"Political Science",0,1,0,Freshman,"ORG-016,ORG-039,ORG-029"
+STU-00026,"Carlos Johnson",carlos.johnson26@example.com,"Not Hispanic or Latino",Asian,28,"Political Science",0,1,0,Sophomore,"ORG-019,ORG-032,ORG-034,ORG-004"
+STU-00027,"Jamal Patel",jamal.patel27@example.com,"Not Hispanic or Latino","Black or African American",19,Chemistry,0,0,0,Sophomore,"ORG-015,ORG-017,ORG-010,ORG-027"
+STU-00028,"Ivy Cruz",ivy.cruz28@example.com,"Hispanic or Latino","Black or African American",25,Psychology,0,1,0,Junior,ORG-007
+STU-00029,"Samir Kaur",samir.kaur29@example.com,"Hispanic or Latino",Asian,35,Psychology,0,1,0,Sophomore,
+STU-00030,"Victor Rivera",victor.rivera30@example.com,,,28,Nursing,0,1,0,Senior,ORG-036
+STU-00031,"Owen Patel",owen.patel31@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",30,"Information Systems",0,0,0,Senior,
+STU-00032,"Ivy Hall",ivy.hall32@example.com,"Hispanic or Latino","American Indian or Alaska Native",18,"Computer Science",0,0,0,Junior,"ORG-017,ORG-034,ORG-021,ORG-022"
+STU-00033,"Liam Hall",liam.hall33@example.com,"Hispanic or Latino","Two or More Races",30,English,0,0,0,Junior,"ORG-016,ORG-037"
+STU-00034,"Nina Young",nina.young34@example.com,"Not Hispanic or Latino","Two or More Races",17,"Computer Science",1,1,0,Sophomore,"ORG-032,ORG-024,ORG-007"
+STU-00035,"Fatima Lewis",fatima.lewis35@example.com,"Not Hispanic or Latino",Asian,30,"Business Administration",1,1,0,Graduate,
+STU-00036,"Zoe Shah",zoe.shah36@example.com,"Not Hispanic or Latino","Two or More Races",25,English,0,0,0,Junior,ORG-011
+STU-00037,"Leila Moore",leila.moore37@example.com,"Not Hispanic or Latino","Two or More Races",23,Mathematics,0,1,0,Senior,
+STU-00038,"Fatima Gupta",fatima.gupta38@example.com,,"Native Hawaiian or Pacific Islander",19,Economics,0,0,0,Sophomore,ORG-009
+STU-00039,"Liam Lopez",liam.lopez39@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",26,"Mechanical Engineering",0,0,0,Senior,"ORG-013,ORG-003"
+STU-00040,"Ivy Clark",ivy.clark40@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",17,"Business Administration",1,0,0,Senior,"ORG-003,ORG-015,ORG-036"
+STU-00041,"Marcus Taylor",marcus.taylor41@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",18,Sociology,0,0,0,Junior,"ORG-025,ORG-031,ORG-007"
+STU-00042,"Isaac Ito",isaac.ito42@example.com,"Not Hispanic or Latino",White,27,Nursing,0,0,0,Sophomore,ORG-009
+STU-00043,"Fatima Jackson",fatima.jackson43@example.com,,"American Indian or Alaska Native",33,"Political Science",0,0,0,Freshman,"ORG-008,ORG-017,ORG-001"
+STU-00044,"Joy Adams",joy.adams44@example.com,,Asian,17,Chemistry,0,0,0,Sophomore,
+STU-00045,"Jamal Reyes",jamal.reyes45@example.com,,"Two or More Races",18,Art,,1,0,Freshman,ORG-040
+STU-00046,"Lena Scott",lena.scott46@example.com,,Asian,21,English,0,0,0,Sophomore,"ORG-011,ORG-017,ORG-019"
+STU-00047,"Grace Martinez",grace.martinez47@example.com,,"Black or African American",17,Physics,1,0,0,Senior,ORG-003
+STU-00048,"Ben Ito",ben.ito48@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",26,"Political Science",0,0,0,Graduate,"ORG-015,ORG-008"
+STU-00049,"Miguel Adams",miguel.adams49@example.com,"Not Hispanic or Latino",White,23,"Information Systems",0,1,0,Junior,ORG-022
+STU-00050,"Diego Hughes",diego.hughes50@example.com,,"Native Hawaiian or Pacific Islander",,,0,0,0,Freshman,"ORG-032,ORG-010,ORG-004,ORG-025"
+STU-00051,"Samir Ahmed",samir.ahmed51@example.com,,"Native Hawaiian or Pacific Islander",27,Physics,0,0,0,Junior,"ORG-015,ORG-024,ORG-010"
+STU-00052,"Lucas Baker",lucas.baker52@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",22,English,0,1,0,Sophomore,"ORG-001,ORG-012,ORG-032,ORG-039"
+STU-00053,"Priya Johnson",priya.johnson53@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",33,Sociology,0,0,0,Sophomore,ORG-031
+STU-00054,"Jordan Singh",jordan.singh54@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",35,Sociology,0,1,0,Freshman,"ORG-006,ORG-031,ORG-019"
+STU-00055,"Leila Hall",leila.hall55@example.com,"Not Hispanic or Latino","Black or African American",33,,0,0,0,Senior,
+STU-00056,"Hannah Patel",hannah.patel56@example.com,"Not Hispanic or Latino","Two or More Races",26,Psychology,0,0,0,Senior,"ORG-038,ORG-003,ORG-028"
+STU-00057,"Chloe Johnson",chloe.johnson57@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",21,English,1,0,0,Freshman,ORG-008
+STU-00058,"Diego Khan",diego.khan58@example.com,"Not Hispanic or Latino",White,30,Mathematics,0,0,0,Junior,
+STU-00059,"Leila Moore",leila.moore59@example.com,"Hispanic or Latino",White,33,Chemistry,0,0,0,Junior,"ORG-028,ORG-019"
+STU-00060,"Zoe Jackson",zoe.jackson60@example.com,"Hispanic or Latino",,26,Physics,0,0,0,Graduate,ORG-020
+STU-00061,"Rosa Young",rosa.young61@example.com,,"Native Hawaiian or Pacific Islander",26,Sociology,,0,0,Freshman,ORG-027
+STU-00062,"Lucas Baker",lucas.baker62@example.com,,Asian,33,Economics,0,0,0,Freshman,ORG-009
+STU-00063,"Jordan Nguyen",jordan.nguyen63@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",35,Chemistry,1,1,0,Junior,"ORG-027,ORG-025"
+STU-00064,"Maya Kaur",maya.kaur64@example.com,,Asian,,Sociology,0,1,0,Sophomore,"ORG-023,ORG-018,ORG-010,ORG-006"
+STU-00065,"Grace Kaur",grace.kaur65@example.com,,White,,"Business Administration",0,0,0,Freshman,"ORG-006,ORG-032,ORG-013,ORG-015"
+STU-00066,"Miguel Webb",miguel.webb66@example.com,"Not Hispanic or Latino",,32,"Political Science",0,0,0,Senior,"ORG-025,ORG-011"
+STU-00067,"Priya Lee",priya.lee67@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",28,Psychology,0,0,1,Freshman,ORG-018
+STU-00068,"Leila Kim",leila.kim68@example.com,,Asian,25,,0,1,0,Sophomore,"ORG-017,ORG-033,ORG-035"
+STU-00069,"Lena Tran",lena.tran69@example.com,"Not Hispanic or Latino","Two or More Races",30,Sociology,0,0,0,Senior,"ORG-006,ORG-039"
+STU-00070,"Liam Brown",liam.brown70@example.com,"Hispanic or Latino",White,34,"Business Administration",0,0,0,Senior,ORG-031
+STU-00071,"Jamal Evans",jamal.evans71@example.com,"Hispanic or Latino","Two or More Races",21,Nursing,1,1,0,Senior,"ORG-001,ORG-034"
+STU-00072,"Liam Gupta",liam.gupta72@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",,Mathematics,1,0,0,Graduate,"ORG-022,ORG-017,ORG-025"
+STU-00073,"Alex Garcia",alex.garcia73@example.com,"Not Hispanic or Latino",Asian,18,Chemistry,0,0,0,Sophomore,"ORG-015,ORG-012,ORG-007,ORG-011"
+STU-00074,"Tara Wilson",tara.wilson74@example.com,,"Native Hawaiian or Pacific Islander",19,"Computer Science",0,0,0,Senior,"ORG-027,ORG-004"
+STU-00075,"Kevin Kim",kevin.kim75@example.com,,Asian,25,Biology,0,0,0,Senior,"ORG-006,ORG-024"
+STU-00076,"Leila Shah",leila.shah76@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",18,"Mechanical Engineering",1,0,0,Junior,"ORG-028,ORG-021,ORG-007"
+STU-00077,"Omar Lewis",omar.lewis77@example.com,"Hispanic or Latino",Asian,19,"Political Science",0,0,0,Freshman,"ORG-002,ORG-005,ORG-012"
+STU-00078,"Joy Reyes",joy.reyes78@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",27,"Business Administration",0,0,0,Sophomore,
+STU-00079,"Fatima Evans",fatima.evans79@example.com,"Hispanic or Latino",,20,"Computer Science",0,0,0,Freshman,ORG-040
+STU-00080,"Omar Chen",omar.chen80@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",29,,0,0,0,Senior,
+STU-00081,"Leila Reyes",leila.reyes81@example.com,"Not Hispanic or Latino","Black or African American",35,Mathematics,0,0,0,Sophomore,"ORG-040,ORG-031,ORG-035"
+STU-00082,"Victor Garcia",victor.garcia82@example.com,,"Black or African American",28,Chemistry,0,1,0,Sophomore,"ORG-008,ORG-026"
+STU-00083,"Jamal Scott",jamal.scott83@example.com,"Not Hispanic or Latino",,23,Mathematics,0,0,0,Senior,"ORG-031,ORG-017"
+STU-00084,"Diego Clark",diego.clark84@example.com,"Not Hispanic or Latino","Two or More Races",32,,0,0,0,Sophomore,"ORG-013,ORG-025,ORG-019,ORG-005"
+STU-00085,"Miguel Lopez",miguel.lopez85@example.com,"Not Hispanic or Latino",Asian,27,"Computer Science",0,0,0,Freshman,
+STU-00086,"Ella Garcia",ella.garcia86@example.com,"Not Hispanic or Latino",Asian,33,"Business Administration",0,0,0,Sophomore,
+STU-00087,"Victor Moore",victor.moore87@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",17,"Information Systems",1,0,0,Sophomore,"ORG-039,ORG-007,ORG-035,ORG-036"
+STU-00088,"Ben Davis",ben.davis88@example.com,,"Native Hawaiian or Pacific Islander",28,Biology,0,0,0,Senior,"ORG-040,ORG-020"
+STU-00089,"Fatima Nguyen",fatima.nguyen89@example.com,"Not Hispanic or Latino",,35,Biology,0,1,0,Junior,ORG-010
+STU-00090,"Diego Diaz",diego.diaz90@example.com,"Hispanic or Latino",Asian,29,Mathematics,0,0,0,Freshman,"ORG-037,ORG-022,ORG-003"
+STU-00091,"Ben Evans",ben.evans91@example.com,,"American Indian or Alaska Native",20,"Mechanical Engineering",0,0,0,Junior,"ORG-005,ORG-015"
+STU-00092,"Ella Hughes",ella.hughes92@example.com,"Hispanic or Latino","American Indian or Alaska Native",19,Sociology,0,0,0,Freshman,"ORG-001,ORG-012,ORG-014,ORG-006"
+STU-00093,"Miguel Young",miguel.young93@example.com,"Hispanic or Latino","American Indian or Alaska Native",26,Physics,0,0,0,Sophomore,
+STU-00094,"Samir Chen",samir.chen94@example.com,"Not Hispanic or Latino","Two or More Races",27,Mathematics,0,0,1,Freshman,
+STU-00095,"Nina Rivera",nina.rivera95@example.com,"Not Hispanic or Latino",,18,Art,1,0,0,Freshman,
+STU-00096,"Kevin Khan",kevin.khan96@example.com,,"Native Hawaiian or Pacific Islander",30,Art,1,1,0,Freshman,"ORG-003,ORG-019"
+STU-00097,"Carlos Garcia",carlos.garcia97@example.com,"Hispanic or Latino","American Indian or Alaska Native",18,Mathematics,0,0,0,Sophomore,"ORG-035,ORG-014,ORG-039,ORG-013"
+STU-00098,"Hannah Jackson",hannah.jackson98@example.com,"Not Hispanic or Latino",White,28,Mathematics,0,1,0,Graduate,ORG-001
+STU-00099,"Kevin Davis",kevin.davis99@example.com,"Not Hispanic or Latino","Black or African American",28,"Computer Science",0,1,0,Freshman,ORG-001
+STU-00100,"Tyler Scott",tyler.scott100@example.com,"Not Hispanic or Latino","Black or African American",30,Sociology,0,0,1,Senior,"ORG-006,ORG-018"
+STU-00101,"Jordan Johnson",jordan.johnson101@example.com,"Not Hispanic or Latino",,18,Sociology,0,1,1,Senior,"ORG-007,ORG-034,ORG-030,ORG-027"
+STU-00102,"Jamal Cohen",jamal.cohen102@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",29,Physics,0,1,0,Graduate,"ORG-014,ORG-034"
+STU-00103,"Hannah Scott",hannah.scott103@example.com,,Asian,26,Mathematics,0,1,0,Graduate,"ORG-027,ORG-012"
+STU-00104,"Aisha Chen",aisha.chen104@example.com,"Not Hispanic or Latino",White,29,Chemistry,1,0,0,Senior,
+STU-00105,"Victor Hall",victor.hall105@example.com,"Not Hispanic or Latino","Black or African American",,Physics,0,0,0,Sophomore,
+STU-00106,"Diego Baker",diego.baker106@example.com,"Not Hispanic or Latino","Black or African American",17,Art,0,1,1,Senior,ORG-031
+STU-00107,"Carlos Evans",carlos.evans107@example.com,,"American Indian or Alaska Native",30,Nursing,1,0,0,Freshman,
+STU-00108,"Andre Moore",andre.moore108@example.com,"Hispanic or Latino",,19,"Computer Science",1,1,0,Sophomore,"ORG-026,ORG-010,ORG-032"
+STU-00109,"Owen Patel",owen.patel109@example.com,,"American Indian or Alaska Native",22,Sociology,0,1,0,Freshman,"ORG-013,ORG-008,ORG-026,ORG-024"
+STU-00110,"Joy Tran",joy.tran110@example.com,"Not Hispanic or Latino","Two or More Races",32,Economics,0,0,0,Freshman,ORG-015
+STU-00111,"Leila Reyes",leila.reyes111@example.com,"Not Hispanic or Latino",White,22,English,0,0,0,Senior,ORG-021
+STU-00112,"Jordan Taylor",jordan.taylor112@example.com,"Not Hispanic or Latino",Asian,24,Mathematics,0,0,0,Senior,"ORG-040,ORG-032"
+STU-00113,"Nina Singh",nina.singh113@example.com,"Not Hispanic or Latino",,21,Psychology,0,0,1,Freshman,"ORG-014,ORG-016"
+STU-00114,"Diego Reyes",diego.reyes114@example.com,"Not Hispanic or Latino",,,Chemistry,0,0,0,Graduate,"ORG-008,ORG-019,ORG-032,ORG-030"
+STU-00115,"Aisha Nguyen",aisha.nguyen115@example.com,,White,28,"Mechanical Engineering",0,0,0,Senior,"ORG-009,ORG-008,ORG-020,ORG-029"
+STU-00116,"Leila Ito",leila.ito116@example.com,,"Native Hawaiian or Pacific Islander",31,,1,1,0,Sophomore,
+STU-00117,"Omar Shah",omar.shah117@example.com,"Not Hispanic or Latino","Black or African American",17,Sociology,0,1,1,Senior,ORG-025
+STU-00118,"Samir Cohen",samir.cohen118@example.com,"Not Hispanic or Latino",,,Mathematics,0,1,0,Senior,"ORG-037,ORG-030,ORG-031,ORG-021"
+STU-00119,"Mei Scott",mei.scott119@example.com,"Not Hispanic or Latino",Asian,33,Physics,,1,1,Sophomore,"ORG-002,ORG-001,ORG-037"
+STU-00120,"Marcus Tran",marcus.tran120@example.com,"Not Hispanic or Latino","Black or African American",,Art,,1,0,Freshman,"ORG-007,ORG-018,ORG-006,ORG-001"
+STU-00121,"Kevin Ito",kevin.ito121@example.com,,"Native Hawaiian or Pacific Islander",19,Psychology,0,0,0,Senior,
+STU-00122,"Ivy Khan",ivy.khan122@example.com,,"Native Hawaiian or Pacific Islander",28,,0,1,0,Graduate,"ORG-023,ORG-003"
+STU-00123,"Aisha Okafor",aisha.okafor123@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",31,English,0,1,0,Senior,
+STU-00124,"Victor Rivera",victor.rivera124@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",18,"Computer Science",0,0,0,Sophomore,"ORG-020,ORG-024,ORG-037"
+STU-00125,"Samir Garcia",samir.garcia125@example.com,"Not Hispanic or Latino",,17,,0,0,0,Sophomore,ORG-013
+STU-00126,"Jamal Evans",jamal.evans126@example.com,"Hispanic or Latino",White,21,Sociology,0,0,0,Freshman,ORG-015
+STU-00127,"Lena Tran",lena.tran127@example.com,,"Two or More Races",28,English,0,0,0,Graduate,"ORG-011,ORG-021,ORG-008"
+STU-00128,"Zoe Khan",zoe.khan128@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",30,Economics,0,0,0,Junior,"ORG-018,ORG-037,ORG-024,ORG-020"
+STU-00129,"Chloe Cohen",chloe.cohen129@example.com,"Hispanic or Latino",Asian,32,"Mechanical Engineering",1,1,0,Senior,ORG-007
+STU-00130,"Leila Taylor",leila.taylor130@example.com,"Hispanic or Latino",White,23,Chemistry,0,1,0,Graduate,"ORG-016,ORG-030,ORG-021,ORG-010"
+STU-00131,"Leila Chen",leila.chen131@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",31,Chemistry,0,0,0,Sophomore,ORG-020
+STU-00132,"Amara Shah",amara.shah132@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",27,"Business Administration",1,1,0,Freshman,ORG-025
+STU-00133,"Kevin Garcia",kevin.garcia133@example.com,"Hispanic or Latino",Asian,18,Physics,0,1,0,Sophomore,"ORG-026,ORG-001,ORG-007,ORG-035"
+STU-00134,"Hannah Okafor",hannah.okafor134@example.com,"Not Hispanic or Latino","Two or More Races",32,Nursing,0,1,0,Graduate,"ORG-010,ORG-014,ORG-009,ORG-006"
+STU-00135,"Chloe Garcia",chloe.garcia135@example.com,"Not Hispanic or Latino",,22,"Political Science",0,0,0,Senior,
+STU-00136,"Kevin Clark",kevin.clark136@example.com,"Not Hispanic or Latino","Black or African American",20,"Business Administration",0,1,0,Junior,
+STU-00137,"Alex Adams",alex.adams137@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",25,Mathematics,0,0,0,Graduate,"ORG-009,ORG-038"
+STU-00138,"Maya Okafor",maya.okafor138@example.com,"Not Hispanic or Latino","Two or More Races",24,"Computer Science",1,1,0,Freshman,"ORG-008,ORG-018"
+STU-00139,"Emma Cruz",emma.cruz139@example.com,"Not Hispanic or Latino","Black or African American",,Psychology,0,1,0,Junior,
+STU-00140,"Victor Moore",victor.moore140@example.com,"Hispanic or Latino","Two or More Races",22,Mathematics,0,0,0,Sophomore,"ORG-029,ORG-012,ORG-002,ORG-032"
+STU-00141,"Carlos Khan",carlos.khan141@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",34,Biology,0,1,0,Junior,ORG-018
+STU-00142,"Miguel Kim",miguel.kim142@example.com,"Not Hispanic or Latino",,27,Mathematics,,0,0,Junior,"ORG-020,ORG-002,ORG-037"
+STU-00143,"Mei Gupta",mei.gupta143@example.com,"Not Hispanic or Latino",White,29,Biology,1,1,0,Senior,"ORG-033,ORG-024"
+STU-00144,"Miguel Moore",miguel.moore144@example.com,"Not Hispanic or Latino",,18,Physics,,1,0,Junior,"ORG-020,ORG-039,ORG-019,ORG-011"
+STU-00145,"Diego Baker",diego.baker145@example.com,"Not Hispanic or Latino","Black or African American",20,Biology,0,1,0,Sophomore,"ORG-011,ORG-016,ORG-002"
+STU-00146,"Lucas Foster",lucas.foster146@example.com,,"Two or More Races",19,Biology,0,0,0,Junior,"ORG-007,ORG-008,ORG-032,ORG-034"
+STU-00147,"Ben Johnson",ben.johnson147@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",22,Chemistry,1,1,0,Sophomore,"ORG-018,ORG-028,ORG-019"
+STU-00148,"Chloe Chen",chloe.chen148@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",35,Biology,0,1,1,Sophomore,"ORG-016,ORG-014,ORG-013,ORG-006"
+STU-00149,"Maya Rivera",maya.rivera149@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",28,"Political Science",0,1,0,Sophomore,"ORG-024,ORG-038,ORG-029,ORG-002"
+STU-00150,"Zoe Jackson",zoe.jackson150@example.com,,White,33,"Mechanical Engineering",1,0,0,Sophomore,
+STU-00151,"Andre Davis",andre.davis151@example.com,,Asian,,Economics,0,0,0,Senior,"ORG-023,ORG-013,ORG-020"
+STU-00152,"Leila Diaz",leila.diaz152@example.com,"Not Hispanic or Latino",,30,,0,1,0,Freshman,ORG-018
+STU-00153,"Miguel Hall",miguel.hall153@example.com,,"Black or African American",24,Chemistry,0,0,0,Graduate,ORG-040
+STU-00154,"Liam Lopez",liam.lopez154@example.com,"Not Hispanic or Latino",White,21,Psychology,0,1,0,Sophomore,"ORG-038,ORG-006,ORG-008,ORG-034"
+STU-00155,"Tyler Baker",tyler.baker155@example.com,"Hispanic or Latino","Black or African American",30,,0,0,0,Senior,"ORG-020,ORG-016"
+STU-00156,"Jordan Young",jordan.young156@example.com,"Not Hispanic or Latino",Asian,35,Sociology,0,0,0,Sophomore,"ORG-002,ORG-003,ORG-023,ORG-033"
+STU-00157,"Omar Kaur",omar.kaur157@example.com,"Not Hispanic or Latino",,33,Physics,0,0,0,Freshman,
+STU-00158,"Tyler Hughes",tyler.hughes158@example.com,,White,29,Mathematics,1,1,0,Freshman,"ORG-007,ORG-026,ORG-014"
+STU-00159,"Priya Chen",priya.chen159@example.com,"Hispanic or Latino",White,22,"Information Systems",0,0,1,Graduate,"ORG-023,ORG-008,ORG-040"
+STU-00160,"Nina Garcia",nina.garcia160@example.com,,"Black or African American",27,Economics,,0,0,Junior,
+STU-00161,"Andre Adams",andre.adams161@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",22,Nursing,0,0,1,Senior,"ORG-006,ORG-017,ORG-020"
+STU-00162,"Victor Rivera",victor.rivera162@example.com,"Hispanic or Latino","Two or More Races",29,Sociology,0,0,0,Graduate,
+STU-00163,"Fatima Kaur",fatima.kaur163@example.com,"Not Hispanic or Latino",,33,,0,0,0,Freshman,ORG-030
+STU-00164,"Samir Taylor",samir.taylor164@example.com,,"Two or More Races",27,,0,0,0,Junior,"ORG-005,ORG-014,ORG-011,ORG-037"
+STU-00165,"Emma Lee",emma.lee165@example.com,"Not Hispanic or Latino","Black or African American",29,"Computer Science",0,0,1,Senior,
+STU-00166,"Chloe Wilson",chloe.wilson166@example.com,"Hispanic or Latino","Two or More Races",22,"Computer Science",0,1,0,Senior,"ORG-005,ORG-032"
+STU-00167,"Liam Wilson",liam.wilson167@example.com,"Not Hispanic or Latino",Asian,23,Sociology,0,1,0,Junior,"ORG-030,ORG-033,ORG-003,ORG-009"
+STU-00168,"Omar Okafor",omar.okafor168@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",22,"Political Science",0,0,0,Junior,"ORG-021,ORG-034"
+STU-00169,"Andre Singh",andre.singh169@example.com,"Not Hispanic or Latino","Black or African American",34,Nursing,1,0,0,Senior,
+STU-00170,"Ben Rivera",ben.rivera170@example.com,"Not Hispanic or Latino",White,20,English,0,0,0,Sophomore,"ORG-040,ORG-035,ORG-037,ORG-010"
+STU-00171,"Fatima Evans",fatima.evans171@example.com,,"Two or More Races",29,"Political Science",0,0,1,Sophomore,
+STU-00172,"Ben Taylor",ben.taylor172@example.com,,"Black or African American",20,Biology,0,1,0,Junior,"ORG-030,ORG-011,ORG-025"
+STU-00173,"Hannah Hughes",hannah.hughes173@example.com,"Not Hispanic or Latino",White,29,"Political Science",0,0,0,Sophomore,ORG-031
+STU-00174,"Kevin Lopez",kevin.lopez174@example.com,"Not Hispanic or Latino",,23,Economics,0,0,0,Junior,"ORG-025,ORG-004"
+STU-00175,"Isaac Davis",isaac.davis175@example.com,,,22,Chemistry,0,0,0,Senior,"ORG-015,ORG-008,ORG-010"
+STU-00176,"Noah Lewis",noah.lewis176@example.com,"Not Hispanic or Latino","Two or More Races",30,Art,0,1,0,Freshman,"ORG-032,ORG-022,ORG-036"
+STU-00177,"Grace Martinez",grace.martinez177@example.com,,Asian,,Psychology,0,0,0,Junior,ORG-002
+STU-00178,"Samir Young",samir.young178@example.com,"Not Hispanic or Latino",White,34,Nursing,0,0,1,Sophomore,
+STU-00179,"Lena Taylor",lena.taylor179@example.com,"Hispanic or Latino","Two or More Races",22,Chemistry,0,1,0,Junior,
+STU-00180,"Noah Evans",noah.evans180@example.com,,Asian,27,"Mechanical Engineering",1,0,0,Freshman,"ORG-027,ORG-040,ORG-002,ORG-038"
+STU-00181,"Jamal Chen",jamal.chen181@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",35,Sociology,1,0,0,Graduate,"ORG-011,ORG-009,ORG-034"
+STU-00182,"Samir Ito",samir.ito182@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",35,,0,0,1,Senior,"ORG-002,ORG-007"
+STU-00183,"Alex Tran",alex.tran183@example.com,"Hispanic or Latino","American Indian or Alaska Native",19,Art,0,1,0,Junior,"ORG-015,ORG-016,ORG-007"
+STU-00184,"Rosa Johnson",rosa.johnson184@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",27,Psychology,0,0,0,Freshman,"ORG-036,ORG-038,ORG-029"
+STU-00185,"Chloe Hall",chloe.hall185@example.com,,"Native Hawaiian or Pacific Islander",32,"Information Systems",0,0,1,Sophomore,ORG-011
+STU-00186,"Leila Ahmed",leila.ahmed186@example.com,,"Native Hawaiian or Pacific Islander",21,Sociology,0,1,1,Sophomore,"ORG-026,ORG-006"
+STU-00187,"Alex Evans",alex.evans187@example.com,"Not Hispanic or Latino",White,23,"Mechanical Engineering",0,0,0,Graduate,ORG-031
+STU-00188,"Lucas Lee",lucas.lee188@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",23,,0,0,0,Freshman,"ORG-006,ORG-012,ORG-023"
+STU-00189,"Chloe Adams",chloe.adams189@example.com,,"Black or African American",26,"Political Science",0,0,0,Sophomore,ORG-012
+STU-00190,"Lucas Martinez",lucas.martinez190@example.com,,"Black or African American",31,"Information Systems",0,0,0,Freshman,"ORG-039,ORG-018,ORG-040"
+STU-00191,"Omar Hall",omar.hall191@example.com,"Not Hispanic or Latino","Two or More Races",25,"Computer Science",0,0,0,Sophomore,"ORG-004,ORG-032,ORG-026,ORG-007"
+STU-00192,"Omar Jackson",omar.jackson192@example.com,"Hispanic or Latino",,28,English,0,0,0,Junior,"ORG-034,ORG-025"
+STU-00193,"Jordan Garcia",jordan.garcia193@example.com,"Not Hispanic or Latino",White,27,"Mechanical Engineering",0,0,1,Graduate,"ORG-029,ORG-017,ORG-019,ORG-002"
+STU-00194,"Joy Evans",joy.evans194@example.com,"Hispanic or Latino",White,27,Nursing,0,0,0,Freshman,"ORG-033,ORG-011,ORG-025"
+STU-00195,"Andre Khan",andre.khan195@example.com,,,24,Economics,,0,0,Senior,"ORG-040,ORG-012"
+STU-00196,"Rosa Hall",rosa.hall196@example.com,,Asian,19,"Information Systems",0,1,0,Freshman,"ORG-026,ORG-012,ORG-018,ORG-024"
+STU-00197,"Mei Nguyen",mei.nguyen197@example.com,"Not Hispanic or Latino",,33,Chemistry,0,0,0,Senior,ORG-034
+STU-00198,"Andre Hall",andre.hall198@example.com,"Not Hispanic or Latino","Two or More Races",23,,0,0,0,Freshman,ORG-040
+STU-00199,"Owen Evans",owen.evans199@example.com,"Not Hispanic or Latino","Two or More Races",22,"Mechanical Engineering",,0,0,Junior,"ORG-015,ORG-031,ORG-024,ORG-016"
+STU-00200,"Diego Moore",diego.moore200@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",34,Chemistry,1,0,0,Junior,
+STU-00201,"Isaac Lopez",isaac.lopez201@example.com,,"Black or African American",25,"Computer Science",0,0,0,Senior,"ORG-002,ORG-020,ORG-019"
+STU-00202,"Tyler Shah",tyler.shah202@example.com,,White,33,"Political Science",0,1,0,Freshman,"ORG-005,ORG-035"
+STU-00203,"Omar Adams",omar.adams203@example.com,"Not Hispanic or Latino",,25,Physics,0,0,0,Freshman,
+STU-00204,"Owen Cohen",owen.cohen204@example.com,,Asian,31,"Computer Science",0,0,0,Sophomore,"ORG-037,ORG-039,ORG-038"
+STU-00205,"Sofia Cruz",sofia.cruz205@example.com,"Hispanic or Latino",,21,"Business Administration",0,0,0,Junior,"ORG-002,ORG-014"
+STU-00206,"Ella Tran",ella.tran206@example.com,"Hispanic or Latino","Two or More Races",25,Economics,0,0,0,Junior,"ORG-022,ORG-018,ORG-012"
+STU-00207,"Tyler Lewis",tyler.lewis207@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",31,"Political Science",0,0,0,Junior,"ORG-029,ORG-034"
+STU-00208,"Jamal Taylor",jamal.taylor208@example.com,,"American Indian or Alaska Native",18,Economics,0,1,0,Junior,
+STU-00209,"Priya Kim",priya.kim209@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",25,Sociology,0,0,0,Sophomore,"ORG-024,ORG-033,ORG-016,ORG-040"
+STU-00210,"Omar Brown",omar.brown210@example.com,"Hispanic or Latino","American Indian or Alaska Native",34,Chemistry,0,0,0,Freshman,"ORG-016,ORG-038,ORG-001,ORG-030"
+STU-00211,"Marcus Hughes",marcus.hughes211@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",24,Psychology,0,0,0,Graduate,"ORG-009,ORG-022,ORG-008,ORG-016"
+STU-00212,"Kevin Martinez",kevin.martinez212@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",19,"Computer Science",0,0,0,Junior,"ORG-022,ORG-029,ORG-037"
+STU-00213,"Grace Nguyen",grace.nguyen213@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",29,Economics,0,0,0,Sophomore,"ORG-005,ORG-035"
+STU-00214,"Emma Johnson",emma.johnson214@example.com,,"American Indian or Alaska Native",23,Biology,0,0,0,Freshman,ORG-021
+STU-00215,"Joy Lopez",joy.lopez215@example.com,"Not Hispanic or Latino",White,23,Chemistry,0,0,0,Senior,"ORG-031,ORG-017,ORG-023,ORG-001"
+STU-00216,"Victor Adams",victor.adams216@example.com,"Not Hispanic or Latino",Asian,26,"Business Administration",0,1,1,Sophomore,"ORG-017,ORG-031"
+STU-00217,"Noah Young",noah.young217@example.com,"Not Hispanic or Latino",White,30,"Business Administration",0,0,0,Junior,"ORG-040,ORG-022,ORG-024,ORG-025"
+STU-00218,"Ethan Evans",ethan.evans218@example.com,"Not Hispanic or Latino",,,Chemistry,1,0,0,Freshman,ORG-022
+STU-00219,"Miguel Lewis",miguel.lewis219@example.com,,,26,Economics,0,0,1,Freshman,ORG-002
+STU-00220,"Hannah Lopez",hannah.lopez220@example.com,,"Black or African American",33,Art,1,1,0,Senior,"ORG-014,ORG-020"
+STU-00221,"Chloe Reyes",chloe.reyes221@example.com,,"Native Hawaiian or Pacific Islander",20,"Political Science",0,0,0,Junior,"ORG-024,ORG-039,ORG-031"
+STU-00222,"Aisha Nguyen",aisha.nguyen222@example.com,"Not Hispanic or Latino",White,32,Sociology,0,1,0,Freshman,"ORG-024,ORG-006,ORG-019"
+STU-00223,"Leila Cruz",leila.cruz223@example.com,,White,32,,0,0,0,Graduate,"ORG-021,ORG-007,ORG-011"
+STU-00224,"Alex Gupta",alex.gupta224@example.com,"Not Hispanic or Latino","Black or African American",22,Sociology,0,0,0,Senior,"ORG-026,ORG-018"
+STU-00225,"Owen Davis",owen.davis225@example.com,"Not Hispanic or Latino",White,19,"Information Systems",0,0,0,Senior,
+STU-00226,"Diego Taylor",diego.taylor226@example.com,,"Two or More Races",20,"Information Systems",1,0,1,Sophomore,ORG-016
+STU-00227,"Miguel Reyes",miguel.reyes227@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",23,Nursing,0,0,0,Junior,
+STU-00228,"Emma Baker",emma.baker228@example.com,"Hispanic or Latino",White,35,Biology,0,0,0,Junior,"ORG-019,ORG-005"
+STU-00229,"Andre Reyes",andre.reyes229@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",34,"Business Administration",0,0,0,Sophomore,ORG-017
+STU-00230,"Miguel Nguyen",miguel.nguyen230@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",31,Physics,0,1,0,Senior,"ORG-020,ORG-033"
+STU-00231,"Grace Lopez",grace.lopez231@example.com,"Not Hispanic or Latino",Asian,,"Business Administration",0,0,0,Junior,ORG-030
+STU-00232,"Amara Lewis",amara.lewis232@example.com,"Not Hispanic or Latino",,25,Nursing,0,0,0,Graduate,"ORG-030,ORG-031,ORG-032"
+STU-00233,"Zoe Webb",zoe.webb233@example.com,"Hispanic or Latino","American Indian or Alaska Native",33,"Computer Science",0,0,0,Junior,"ORG-033,ORG-015,ORG-031,ORG-004"
+STU-00234,"Alex Chen",alex.chen234@example.com,"Not Hispanic or Latino",White,20,Economics,0,0,0,Junior,"ORG-031,ORG-037,ORG-025"
+STU-00235,"Diego Lewis",diego.lewis235@example.com,"Hispanic or Latino","American Indian or Alaska Native",23,Nursing,0,1,0,Freshman,"ORG-039,ORG-015,ORG-040"
+STU-00236,"Liam Cohen",liam.cohen236@example.com,,"Black or African American",34,Art,0,0,0,Sophomore,
+STU-00237,"Ben Kim",ben.kim237@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",17,"Information Systems",0,0,0,Freshman,ORG-025
+STU-00238,"Ivy Diaz",ivy.diaz238@example.com,"Not Hispanic or Latino",,21,English,0,0,1,Senior,"ORG-002,ORG-006"
+STU-00239,"Aisha Okafor",aisha.okafor239@example.com,,"Native Hawaiian or Pacific Islander",22,Economics,0,0,0,Freshman,"ORG-034,ORG-008,ORG-024,ORG-023"
+STU-00240,"Zoe Shah",zoe.shah240@example.com,"Not Hispanic or Latino",,27,"Political Science",1,0,0,Senior,"ORG-011,ORG-037,ORG-040,ORG-008"
+STU-00241,"Aisha Davis",aisha.davis241@example.com,"Not Hispanic or Latino","Black or African American",34,"Political Science",1,0,0,Senior,"ORG-026,ORG-011,ORG-015,ORG-034"
+STU-00242,"Hannah Webb",hannah.webb242@example.com,"Hispanic or Latino","Black or African American",20,"Political Science",0,1,0,Junior,
+STU-00243,"Maya Johnson",maya.johnson243@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",33,"Computer Science",0,0,0,Graduate,"ORG-034,ORG-027,ORG-017"
+STU-00244,"Liam Evans",liam.evans244@example.com,"Not Hispanic or Latino",,24,Psychology,0,1,0,Junior,ORG-014
+STU-00245,"Fatima Khan",fatima.khan245@example.com,"Not Hispanic or Latino","Two or More Races",28,Biology,1,0,0,Junior,"ORG-001,ORG-032"
+STU-00246,"Lena Scott",lena.scott246@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",22,Art,1,0,0,Senior,
+STU-00247,"Fatima Okafor",fatima.okafor247@example.com,"Not Hispanic or Latino",Asian,26,English,0,0,0,Freshman,
+STU-00248,"Leila Jackson",leila.jackson248@example.com,"Not Hispanic or Latino","Two or More Races",28,"Computer Science",0,0,0,Graduate,ORG-020
+STU-00249,"Ella Jackson",ella.jackson249@example.com,"Not Hispanic or Latino","Black or African American",34,"Business Administration",0,0,0,Freshman,
+STU-00250,"Chloe Johnson",chloe.johnson250@example.com,"Not Hispanic or Latino",,30,"Mechanical Engineering",0,1,0,Freshman,"ORG-001,ORG-009,ORG-003"
+STU-00251,"Noah Chen",noah.chen251@example.com,"Not Hispanic or Latino","Two or More Races",19,Physics,0,0,0,Senior,"ORG-018,ORG-019,ORG-036,ORG-022"
+STU-00252,"Lucas Kaur",lucas.kaur252@example.com,"Not Hispanic or Latino",Asian,35,"Information Systems",0,0,0,Freshman,"ORG-007,ORG-026,ORG-001"
+STU-00253,"Priya Nguyen",priya.nguyen253@example.com,"Hispanic or Latino","Two or More Races",26,Sociology,1,1,0,Junior,"ORG-033,ORG-040,ORG-003,ORG-008"
+STU-00254,"Samir Davis",samir.davis254@example.com,"Not Hispanic or Latino",Asian,20,Psychology,0,0,0,Senior,"ORG-028,ORG-021,ORG-023,ORG-030"
+STU-00255,"Zoe Adams",zoe.adams255@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",32,Psychology,,0,0,Senior,"ORG-009,ORG-004,ORG-020"
+STU-00256,"Andre Webb",andre.webb256@example.com,,"Native Hawaiian or Pacific Islander",32,"Computer Science",,1,0,Junior,"ORG-013,ORG-021,ORG-011"
+STU-00257,"Grace Moore",grace.moore257@example.com,,"American Indian or Alaska Native",25,Physics,0,0,0,Junior,
+STU-00258,"Hannah Lee",hannah.lee258@example.com,"Hispanic or Latino",Asian,20,,0,0,1,Sophomore,ORG-007
+STU-00259,"Leila Clark",leila.clark259@example.com,"Hispanic or Latino","American Indian or Alaska Native",32,Biology,0,0,0,Freshman,"ORG-023,ORG-009"
+STU-00260,"Miguel Lopez",miguel.lopez260@example.com,"Not Hispanic or Latino","Black or African American",21,Psychology,1,0,0,Sophomore,"ORG-011,ORG-036"
+STU-00261,"Tara Reyes",tara.reyes261@example.com,"Not Hispanic or Latino",,21,"Information Systems",0,0,0,Freshman,
+STU-00262,"Jordan Taylor",jordan.taylor262@example.com,"Hispanic or Latino","American Indian or Alaska Native",35,"Political Science",0,1,0,Senior,
+STU-00263,"Nina Diaz",nina.diaz263@example.com,"Not Hispanic or Latino","Black or African American",29,"Information Systems",0,0,0,Junior,"ORG-028,ORG-039,ORG-037"
+STU-00264,"Ethan Lee",ethan.lee264@example.com,,White,31,Chemistry,0,0,0,Graduate,ORG-019
+STU-00265,"Aisha Martinez",aisha.martinez265@example.com,,"American Indian or Alaska Native",26,"Business Administration",0,0,1,Senior,"ORG-011,ORG-040"
+STU-00266,"Priya Cruz",priya.cruz266@example.com,"Hispanic or Latino",White,32,Economics,1,0,0,Senior,
+STU-00267,"Sofia Nguyen",sofia.nguyen267@example.com,"Not Hispanic or Latino",Asian,17,Chemistry,0,0,0,Junior,"ORG-024,ORG-029,ORG-007"
+STU-00268,"Grace Diaz",grace.diaz268@example.com,,"Black or African American",35,Physics,0,0,0,Senior,
+STU-00269,"Rosa Rivera",rosa.rivera269@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",19,Sociology,0,0,0,Freshman,ORG-002
+STU-00270,"Leila Hughes",leila.hughes270@example.com,"Not Hispanic or Latino",White,22,"Business Administration",0,0,0,Senior,"ORG-007,ORG-011"
+STU-00271,"Rosa Diaz",rosa.diaz271@example.com,"Not Hispanic or Latino",,17,"Computer Science",0,0,0,Graduate,ORG-023
+STU-00272,"Alex Adams",alex.adams272@example.com,"Not Hispanic or Latino","Black or African American",18,Chemistry,0,0,0,Junior,
+STU-00273,"Victor Ahmed",victor.ahmed273@example.com,"Not Hispanic or Latino","Two or More Races",21,"Political Science",0,0,0,Freshman,"ORG-035,ORG-039,ORG-012"
+STU-00274,"Ivy Moore",ivy.moore274@example.com,"Not Hispanic or Latino",Asian,17,,0,0,0,Graduate,"ORG-015,ORG-023,ORG-036,ORG-032"
+STU-00275,"Ethan Lewis",ethan.lewis275@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",20,Psychology,1,0,0,Senior,
+STU-00276,"Leila Baker",leila.baker276@example.com,,,22,English,0,0,0,Senior,
+STU-00277,"Priya Singh",priya.singh277@example.com,,,23,Chemistry,1,0,0,Junior,"ORG-028,ORG-005,ORG-015"
+STU-00278,"Lena Ahmed",lena.ahmed278@example.com,,"American Indian or Alaska Native",32,"Mechanical Engineering",0,0,0,Sophomore,"ORG-013,ORG-017"
+STU-00279,"Rosa Hughes",rosa.hughes279@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",34,"Computer Science",1,1,0,Senior,"ORG-018,ORG-012"
+STU-00280,"Fatima Kim",fatima.kim280@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",27,"Computer Science",,1,0,Junior,"ORG-008,ORG-031"
+STU-00281,"Liam Gupta",liam.gupta281@example.com,"Not Hispanic or Latino",White,32,Nursing,0,0,0,Senior,"ORG-032,ORG-036,ORG-037,ORG-018"
+STU-00282,"Marcus Moore",marcus.moore282@example.com,"Not Hispanic or Latino",,18,"Computer Science",0,0,0,Senior,"ORG-021,ORG-023,ORG-028,ORG-011"
+STU-00283,"Amara Shah",amara.shah283@example.com,"Not Hispanic or Latino","American Indian or Alaska Native",18,Psychology,0,1,0,Sophomore,
+STU-00284,"Andre Nguyen",andre.nguyen284@example.com,"Not Hispanic or Latino",,28,"Computer Science",0,1,0,Junior,"ORG-029,ORG-007"
+STU-00285,"Samir Kim",samir.kim285@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",24,English,0,0,0,Graduate,"ORG-028,ORG-021,ORG-020,ORG-017"
+STU-00286,"Sofia Johnson",sofia.johnson286@example.com,"Hispanic or Latino",White,30,,0,0,0,Freshman,"ORG-015,ORG-016,ORG-025"
+STU-00287,"Noah Shah",noah.shah287@example.com,"Not Hispanic or Latino",Asian,24,"Business Administration",0,0,0,Graduate,ORG-030
+STU-00288,"Omar Shah",omar.shah288@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",28,"Mechanical Engineering",0,0,0,Junior,"ORG-015,ORG-007"
+STU-00289,"Carlos Clark",carlos.clark289@example.com,"Not Hispanic or Latino","Two or More Races",30,Psychology,0,1,0,Freshman,
+STU-00290,"Ethan Nguyen",ethan.nguyen290@example.com,"Not Hispanic or Latino",White,35,,1,0,0,Freshman,"ORG-033,ORG-010,ORG-035"
+STU-00291,"Victor Lopez",victor.lopez291@example.com,"Hispanic or Latino","Native Hawaiian or Pacific Islander",33,Chemistry,0,0,1,Senior,"ORG-036,ORG-029,ORG-002,ORG-008"
+STU-00292,"Hannah Singh",hannah.singh292@example.com,"Not Hispanic or Latino",White,21,"Mechanical Engineering",0,0,0,Senior,ORG-014
+STU-00293,"Grace Chen",grace.chen293@example.com,"Not Hispanic or Latino",White,21,"Political Science",0,0,0,Sophomore,"ORG-016,ORG-021,ORG-017,ORG-040"
+STU-00294,"Chloe Hall",chloe.hall294@example.com,,"American Indian or Alaska Native",17,"Business Administration",0,1,0,Freshman,"ORG-030,ORG-023"
+STU-00295,"Carlos Kim",carlos.kim295@example.com,,"Black or African American",28,"Information Systems",1,0,0,Freshman,
+STU-00296,"Omar Kim",omar.kim296@example.com,,,22,Chemistry,0,1,0,Junior,"ORG-038,ORG-037"
+STU-00297,"Tyler Moore",tyler.moore297@example.com,,Asian,34,Psychology,0,0,0,Junior,"ORG-024,ORG-005,ORG-008,ORG-031"
+STU-00298,"Liam Kaur",liam.kaur298@example.com,,"Black or African American",21,,0,0,0,Junior,ORG-003
+STU-00299,"Liam Lewis",liam.lewis299@example.com,"Not Hispanic or Latino","Native Hawaiian or Pacific Islander",26,Biology,0,0,0,Senior,ORG-028
+STU-00300,"Rosa Lewis",rosa.lewis300@example.com,"Not Hispanic or Latino",,17,"Information Systems",0,0,0,Junior,"ORG-031,ORG-025"

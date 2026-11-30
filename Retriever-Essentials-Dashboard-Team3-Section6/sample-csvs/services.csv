@@ -1,0 +1,31 @@
+service_id,name,category,students_served,operating_cost,notes
+SVC-001,"Food Pantry",Food,689,24952.52,"Funded by student fees"
+SVC-002,"Meal Swipe Share",Food,1451,108248.90,"Open weekdays"
+SVC-003,"Tutoring Center",Academic,354,26726.41,
+SVC-004,"Writing Lab",Academic,879,90535.99,"Walk-ins welcome, appointments preferred"
+SVC-005,"Math Help Desk",Academic,890,135211.36,"Expanded hours during finals"
+SVC-006,"Study Skills Workshops",Academic,527,55459.40,"Open weekdays"
+SVC-007,Counseling,Wellness,55,77098.08,"Expanded hours during finals"
+SVC-008,"Peer Support Line",Wellness,1280,42600.91,"Walk-ins welcome, appointments preferred"
+SVC-009,"Wellness Coaching",Wellness,402,100857.62,
+SVC-010,"Fitness Classes",Wellness,88,118860.04,"Funded by student fees"
+SVC-011,"Emergency Grants",Financial,164,27771.06,"Partnership with local nonprofit"
+SVC-012,"Textbook Lending Library",Financial,407,21754.84,"Partnership with local nonprofit"
+SVC-013,"Budgeting Workshops",Financial,551,146571.47,"Walk-ins welcome, appointments preferred"
+SVC-014,"Scholarship Search Help",Financial,39,44611.78,
+SVC-015,"Housing Assistance",Housing,819,22427.24,"Open weekdays"
+SVC-016,"Roommate Mediation",Housing,1406,65654.48,"Walk-ins welcome, appointments preferred"
+SVC-017,"Resume Review",Career,477,17349.32,"Expanded hours during finals"
+SVC-018,"Mock Interviews",Career,1058,103654.76,"Partnership with local nonprofit"
+SVC-019,"Job Fair",Career,52,43268.56,
+SVC-020,"Internship Placement",Career,713,91579.45,"Partnership with local nonprofit"
+SVC-021,"Laptop Loan Program",Technology,242,109127.02,"Funded by student fees"
+SVC-022,"Wi-Fi Hotspot Loans",Technology,673,115595.93,
+SVC-023,"Software Licensing",Technology,22,73403.79,
+SVC-024,"Campus Shuttle",Transportation,1494,115247.74,"Partnership with local nonprofit"
+SVC-025,"Bike Share",Transportation,685,126497.96,"Partnership with local nonprofit"
+SVC-026,"Late-Night Ride Service",Transportation,168,146200.60,"Expanded hours during finals"
+SVC-027,"Childcare Support",Wellness,909,145274.89,"Walk-ins welcome, appointments preferred"
+SVC-028,"Legal Aid Clinic",Financial,918,8290.06,"Walk-ins welcome, appointments preferred"
+SVC-029,"Language Exchange",Academic,64,95276.80,"Partnership with local nonprofit"
+SVC-030,"Accessibility Accommodations",Academic,1070,86615.54,"Funded by student fees"

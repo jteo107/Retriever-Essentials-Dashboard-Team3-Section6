@@ -21,17 +21,18 @@ class EventImporter extends Importer
             ImportColumn::make('event_id')
                 ->requiredMapping()
                 ->rules(['required', 'max:255']),
-            ImportColumn::make('description'),
+            ImportColumn::make('description')
+                ->rules(['nullable']),
             ImportColumn::make('event_date')
                 ->requiredMapping()
                 ->rules(['required', 'date']),
             ImportColumn::make('location')
-                ->rules(['max:255']),
+                ->rules(['nullable', 'max:255']),
             ImportColumn::make('attendance')
                 ->numeric()
-                ->rules(['integer']),
+                ->rules(['nullable', 'integer', 'min:0']),
             ImportColumn::make('studentOrg')
-                ->relationship(),
+                ->relationship(resolveUsing: 'OrgID'),
         ];
     }
 
