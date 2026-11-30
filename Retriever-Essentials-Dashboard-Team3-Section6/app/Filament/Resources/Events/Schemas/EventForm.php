@@ -1,0 +1,32 @@
+<?php
+
+namespace App\Filament\Resources\Events\Schemas;
+
+use Filament\Forms\Components\DateTimePicker;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
+use Filament\Schemas\Schema;
+
+class EventForm
+{
+    public static function configure(Schema $schema): Schema
+    {
+        return $schema
+            ->components([
+                TextInput::make('name')
+                    ->required(),
+                TextInput::make('event_id')
+                    ->required(),
+                Textarea::make('description')
+                    ->columnSpanFull(),
+                DateTimePicker::make('event_date')
+                    ->required(),
+                TextInput::make('locaton'),
+                TextInput::make('attendance')
+                    ->numeric(),
+                Select::make('student_org_id')
+                    ->relationship('studentOrg', 'name'),
+            ]);
+    }
+}
