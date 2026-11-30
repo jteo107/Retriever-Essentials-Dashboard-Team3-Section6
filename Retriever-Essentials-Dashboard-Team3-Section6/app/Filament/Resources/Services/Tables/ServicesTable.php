@@ -12,6 +12,7 @@ use Filament\Tables\Columns\Summarizers\Sum;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\Filter;
 use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Grouping\Group;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 
@@ -19,10 +20,35 @@ class ServicesTable
 {
     private const COST_PER_STUDENT_SQL = 'CASE WHEN students_served > 0 THEN operating_cost * 1.0 / students_served END';
 
+    // A service's range across all entries with the same name, for sorting the Start/End columns
+    // (services with no dates sort last either way).
+    private const RANGE_START_SQL = '(SELECT MIN(s2.start_date) FROM services s2 WHERE s2.name = services.name)';
+
+    private const RANGE_END_SQL = '(SELECT MAX(s2.end_date) FROM services s2 WHERE s2.name = services.name)';
+
+    /**
+     * "This entry: Aug 24, 2026 – Dec 18, 2026", for the Start/End tooltips.
+     */
+    private static function entryPeriod(Service $record): ?string
+    {
+        if (! $record->start_date && ! $record->end_date) {
+            return null;
+        }
+
+        return 'This entry: '.($record->start_date?->format('M j, Y') ?? '?').' – '.($record->end_date?->format('M j, Y') ?? '?');
+    }
+
     public static function configure(Table $table): Table
     {
         return $table
             ->defaultSort('created_at', 'desc')
+            // Optional: group the list by service, with each service's range and subtotals.
+            ->groups([
+                Group::make('name')
+                    ->label('Service')
+                    ->collapsible()
+                    ->getDescriptionFromRecordUsing(fn (Service $record): ?string => Service::rangeLabel($record->name)),
+            ])
             ->columns([
                 TextColumn::make('created_at')
                     ->dateTime()
@@ -35,28 +61,54 @@ class ServicesTable
                 TextColumn::make('name')
                     ->label('Service')
                     ->searchable()
-                    ->sortable(),
+                    ->sortable()
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('category')
                     ->formatStateUsing(fn (?string $state): string => Service::CATEGORIES[$state] ?? (string) $state)
                     ->badge()
-                    ->sortable(),
+                    ->sortable()
+                    ->toggleable(),
                 TextColumn::make('students_served')
                     ->label('Students Served')
                     ->numeric()
                     ->sortable()
-                    ->summarize(Sum::make()->label('Total')),
+                    ->summarize(Sum::make()->label('Total'))
+                    ->toggleable(),
                 TextColumn::make('operating_cost')
                     ->label('Operating Cost')
                     ->money('USD')
                     ->sortable()
-                    ->summarize(Sum::make()->label('Total')->money('USD')),
+                    ->summarize(Sum::make()->label('Total')->money('USD'))
+                    ->toggleable(),
                 TextColumn::make('cost_per_student')
                     ->label('Cost / Student')
                     ->state(fn (Service $record): ?float => $record->cost_per_student)
                     ->money('USD')
                     ->placeholder('-')
                     ->sortable(query: fn (Builder $query, string $direction): Builder => $query
-                        ->orderByRaw(self::COST_PER_STUDENT_SQL.' '.($direction === 'desc' ? 'desc' : 'asc'))),
+                        ->orderByRaw(self::COST_PER_STUDENT_SQL.' '.($direction === 'desc' ? 'desc' : 'asc')))
+                    ->toggleable(),
+                // The service's range: earliest start / latest end across all entries with this name
+                // (each entry is one period). Hover shows this entry's own period.
+                TextColumn::make('start_date')
+                    ->label('Start')
+                    ->state(fn (Service $record) => Service::rangeFor($record->name)['start'])
+                    ->date()
+                    ->placeholder('-')
+                    ->tooltip($entryPeriod = fn (Service $record): ?string => self::entryPeriod($record))
+                    ->sortable(query: fn (Builder $query, string $direction): Builder => $query
+                        ->orderByRaw(self::RANGE_START_SQL.' IS NULL, '.self::RANGE_START_SQL.' '.($direction === 'desc' ? 'desc' : 'asc')))
+                    ->toggleable(),
+                TextColumn::make('end_date')
+                    ->label('End')
+                    ->state(fn (Service $record) => Service::rangeFor($record->name)['end'])
+                    ->date()
+                    ->placeholder('-')
+                    ->tooltip($entryPeriod)
+                    ->sortable(query: fn (Builder $query, string $direction): Builder => $query
+                        ->orderByRaw(self::RANGE_END_SQL.' IS NULL, '.self::RANGE_END_SQL.' '.($direction === 'desc' ? 'desc' : 'asc')))
+                    ->toggleable(),
             ])
             ->filters([
                 SelectFilter::make('category')

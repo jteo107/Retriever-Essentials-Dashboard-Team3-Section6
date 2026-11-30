@@ -24,19 +24,31 @@ class EventsTable
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('name')
-                    ->searchable(),
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('event_id')
-                    ->searchable(),
+                    ->label('Event ID')
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('event_date')
+                    ->label('Date')
                     ->dateTime()
-                    ->sortable(),
+                    ->sortable()
+                    ->toggleable(),
                 TextColumn::make('locaton')
-                    ->searchable(),
+                    ->label('Location')
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('attendance')
                     ->numeric()
-                    ->sortable(),
+                    ->sortable()
+                    ->toggleable(),
                 TextColumn::make('studentOrg.name')
-                    ->searchable(),
+                    ->label('Student Org')
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
             ])
             ->filters([
                 //

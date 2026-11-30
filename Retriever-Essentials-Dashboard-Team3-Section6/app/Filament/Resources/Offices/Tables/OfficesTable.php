@@ -20,22 +20,30 @@ class OfficesTable
             ->columns([
                 TextColumn::make('name')
                     ->label('Office Name')
-                    ->searchable(),
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('office_id')
                     ->label('Office ID')
                     ->sortable()
-                    ->searchable(),
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('email')
-                    ->label('Email'),
+                    ->label('Email')
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('office_head')
-                    ->label('Head of Office'),
+                    ->label('Head of Office')
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('budget')
                     ->sortable()
-                    ->label('Total Budget'),
+                    ->label('Total Budget')
+                    ->toggleable(),
                 TextColumn::make('remaining_budget')
                     ->sortable()
                     ->label('Remaining Budget')
-                    ->money('USD'),
+                    ->money('USD')
+                    ->toggleable(),
             ])
             ->filters([
                 Filter::make('budget')

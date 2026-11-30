@@ -25,19 +25,26 @@ class StudentOrgsTable
                     ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('name')
                     ->label('Organization Name')
-                    ->searchable(),
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('email')
                     ->label('Email address')
-                    ->searchable(),
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('OrgID')
                     ->label('Org ID')
-                    ->searchable(),
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('attendance')
                     ->label('Attendance')
                     ->numeric()
-                    ->sortable(),
+                    ->sortable()
+                    ->toggleable(),
                 TextColumn::make('department')
-                    ->searchable(),
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
             ])
             ->filters([
                 //

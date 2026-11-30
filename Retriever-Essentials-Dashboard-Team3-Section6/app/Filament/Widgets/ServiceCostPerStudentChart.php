@@ -30,16 +30,21 @@ class ServiceCostPerStudentChart extends ChartWidget
 
     protected function getData(): array
     {
-        $services = Service::where('students_served', '>', 0)
+        // One bar per service: entries with the same name are periods of it, so combine them.
+        $services = Service::query()
+            ->selectRaw('name, SUM(students_served) as students, SUM(operating_cost) as cost')
+            ->groupBy('name')
+            ->having('students', '>', 0)
             ->get()
-            ->sortByDesc(fn (Service $service) => $service->cost_per_student)
+            ->map(fn ($row) => ['name' => $row->name, 'cost_per_student' => round((float) $row->cost / (int) $row->students, 2)])
+            ->sortByDesc('cost_per_student')
             ->values();
 
         return [
             'labels' => $services->pluck('name')->all(),
             'datasets' => [[
                 'label' => 'Cost per student ($)',
-                'data' => $services->map(fn (Service $service) => $service->cost_per_student)->all(),
+                'data' => $services->pluck('cost_per_student')->all(),
                 'backgroundColor' => '#10b981',
             ]],
         ];

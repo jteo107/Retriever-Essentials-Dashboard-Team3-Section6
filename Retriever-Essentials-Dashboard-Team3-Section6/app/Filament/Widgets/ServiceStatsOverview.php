@@ -14,7 +14,8 @@ class ServiceStatsOverview extends StatsOverviewWidget
 
     protected function getStats(): array
     {
-        $serviceCount = Service::count();
+        // Entries with the same name are periods of one service, so count services by name.
+        $serviceCount = Service::distinct()->count('name');
         $studentsServed = (int) Service::sum('students_served');
         $operatingCost = (float) Service::sum('operating_cost');
 

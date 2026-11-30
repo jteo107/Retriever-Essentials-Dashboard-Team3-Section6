@@ -34,6 +34,26 @@ class ServiceInfolist
                     ->state(fn (Service $record): ?float => $record->cost_per_student)
                     ->money('USD')
                     ->placeholder('-'),
+                // The service's range across all entries with this name (each entry is one period),
+                // with this entry's own date underneath when it differs.
+                TextEntry::make('start_date')
+                    ->label('Start')
+                    ->state(fn (Service $record) => Service::rangeFor($record->name)['start'])
+                    ->date()
+                    ->placeholder('-')
+                    ->helperText(fn (Service $record): ?string => $record->start_date
+                        && ! $record->start_date->equalTo(Service::rangeFor($record->name)['start'])
+                            ? 'This entry: '.$record->start_date->format('M j, Y')
+                            : null),
+                TextEntry::make('end_date')
+                    ->label('End')
+                    ->state(fn (Service $record) => Service::rangeFor($record->name)['end'])
+                    ->date()
+                    ->placeholder('-')
+                    ->helperText(fn (Service $record): ?string => $record->end_date
+                        && ! $record->end_date->equalTo(Service::rangeFor($record->name)['end'])
+                            ? 'This entry: '.$record->end_date->format('M j, Y')
+                            : null),
                 TextEntry::make('notes')
                     ->placeholder('-')
                     ->columnSpanFull(),

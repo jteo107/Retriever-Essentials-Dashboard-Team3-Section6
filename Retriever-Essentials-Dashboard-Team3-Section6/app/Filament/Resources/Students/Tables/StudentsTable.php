@@ -24,17 +24,23 @@ class StudentsTable
                     ->dateTime()
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
+                // Shown by default: name, student ID, major, class. Everything else can be toggled on.
                 TextColumn::make('name')
                     ->label('Student Name')
-                    ->searchable(),
+                    ->searchable()
+                    ->wrap()
+                    ->toggleable(),
                 TextColumn::make('email')
                     ->label('Email Address')
-                    ->searchable(),
+                    ->searchable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('studentID')
                     ->label('Student ID')
-                    ->searchable(),
+                    ->searchable()
+                    ->toggleable(),
                 TextColumn::make('ethnicity')
-                    ->label('Ethnicity'),
+                    ->label('Ethnicity')
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('race')
                     ->label('Race')
                     ->formatStateUsing(fn (string $state): string => match ($state) {
@@ -49,25 +55,36 @@ class StudentsTable
                         'other' => 'Other',
                         'not_specified' => 'Not Specified/Prefer not to say',
                         default => $state,
-                    }),
+                    })
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('age')
                     ->numeric()
                     ->label('Age')
-                    ->sortable(),
+                    ->sortable()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 TextColumn::make('major')
-                    ->label('Major'),
+                    ->label('Major')
+                    ->wrap()
+                    ->toggleable(),
                 IconColumn::make('transfer_status')
                     ->label('Transfer Status')
-                    ->boolean(),
+                    ->boolean()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 IconColumn::make('first_gen')
                     ->label('First Gen Status')
-                    ->boolean(),
+                    ->boolean()
+                    ->toggleable(isToggledHiddenByDefault: true),
                 IconColumn::make('international')
                     ->label('International Status')
-                    ->boolean(),
-                IconColumn::make('student_class')
+                    ->boolean()
+                    ->toggleable(isToggledHiddenByDefault: true),
+                // Class is text (freshman, sophomore, ...), so show it as text rather than a yes/no icon.
+                TextColumn::make('student_class')
                     ->label('Student Class')
-                    ->boolean(),
+                    ->formatStateUsing(fn (?string $state): string => ucfirst((string) $state))
+                    ->placeholder('-')
+                    ->sortable()
+                    ->toggleable(),
             ])
             ->filters([
                 //
