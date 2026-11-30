@@ -2,11 +2,14 @@
 
 namespace App\Filament\Widgets;
 
+use App\Filament\Widgets\Concerns\ExportsChart;
 use App\Models\StudentOrg;
 use Filament\Widgets\ChartWidget;
 
 class StudentOrgMembersChart extends ChartWidget
 {
+    use ExportsChart;
+
     protected static ?int $sort = 1;
 
     protected int|string|array $columnSpan = 'full';

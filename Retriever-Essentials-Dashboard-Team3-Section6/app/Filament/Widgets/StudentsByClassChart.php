@@ -2,11 +2,14 @@
 
 namespace App\Filament\Widgets;
 
+use App\Filament\Widgets\Concerns\ExportsChart;
 use App\Models\Student;
 use Filament\Widgets\ChartWidget;
 
 class StudentsByClassChart extends ChartWidget
 {
+    use ExportsChart;
+
     protected static ?int $sort = 2;
 
     protected ?string $heading = 'Students by Class';
