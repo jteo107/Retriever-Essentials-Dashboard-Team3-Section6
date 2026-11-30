@@ -2,11 +2,14 @@
 
 namespace App\Filament\Widgets;
 
+use App\Filament\Widgets\Concerns\ExportsChart;
 use App\Models\Student;
 use Filament\Widgets\ChartWidget;
 
 class StudentsByMajorChart extends ChartWidget
 {
+    use ExportsChart;
+
     protected static ?int $sort = 3;
 
     protected ?string $heading = 'Top Majors';
