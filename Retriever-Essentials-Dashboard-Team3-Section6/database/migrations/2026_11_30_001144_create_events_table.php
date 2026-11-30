@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('event_id')->unique();
             $table->text('description')->nullable();
             $table->dateTime('event_date');
-            $table->string('locaton')->nullable();
+            $table->string('location')->nullable();
             $table->unsignedInteger('attendance')->nullable();
             $table->foreignId('student_org_id')->nullable()
                 ->constrained('student_orgs')->nullOnDelete();

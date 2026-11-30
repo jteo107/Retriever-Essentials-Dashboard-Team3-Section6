@@ -30,7 +30,7 @@ class EventsTable
                 TextColumn::make('event_date')
                     ->dateTime()
                     ->sortable(),
-                TextColumn::make('locaton')
+                TextColumn::make('location')
                     ->searchable(),
                 TextColumn::make('attendance')
                     ->numeric()

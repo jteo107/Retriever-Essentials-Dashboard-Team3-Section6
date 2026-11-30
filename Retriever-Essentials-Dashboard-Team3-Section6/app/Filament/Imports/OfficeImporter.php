@@ -32,9 +32,9 @@ class OfficeImporter extends Importer
 
     public function resolveRecord(): ?Office
     {
-        return Office::query()
-            ->where('office_id', $this->data['office_id'])
-            ->first();
+        return Office::firstOrNew([
+            'office_id' => $this->data['office_id'],
+        ]);
     }
 
     public static function getCompletedNotificationBody(Import $import): string

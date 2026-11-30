@@ -25,7 +25,7 @@ class EventImporter extends Importer
             ImportColumn::make('event_date')
                 ->requiredMapping()
                 ->rules(['required', 'date']),
-            ImportColumn::make('locaton')
+            ImportColumn::make('location')
                 ->rules(['max:255']),
             ImportColumn::make('attendance')
                 ->numeric()
