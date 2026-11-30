@@ -24,6 +24,17 @@ class StudentOrgForm
                 TextInput::make('attendance')
                     ->numeric(),
                 TextInput::make('department'),
+                TextInput::make('budget')
+                    ->label('Total Budget')
+                    ->numeric()
+                    ->prefix('$')
+                    ->required(),
+                TextInput::make('spent')
+                    ->label('Amount Spent')
+                    ->numeric()
+                    ->prefix('$')
+                    ->minValue(0)
+                    ->required(),
             ]);
     }
 }

@@ -6,6 +6,7 @@ use App\Filament\Resources\StudentOrgs\StudentOrgResource;
 use Filament\Actions\CreateAction;
 use Filament\Resources\Pages\ListRecords;
 use App\Filament\Resources\Students\Widgets\StudentStatsOverview;
+use App\Filament\Resources\StudentOrgs\Widgets\StudentOrgBudgetOverview;
 
 class ListStudentOrgs extends ListRecords
 {
@@ -21,6 +22,7 @@ class ListStudentOrgs extends ListRecords
     {
         return [
             StudentStatsOverview::class,
+            StudentOrgBudgetOverview::class,
         ];
     }
 }

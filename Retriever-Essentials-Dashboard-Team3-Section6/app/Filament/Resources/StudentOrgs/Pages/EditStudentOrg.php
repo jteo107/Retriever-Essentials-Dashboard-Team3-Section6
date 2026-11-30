@@ -18,4 +18,12 @@ class EditStudentOrg extends EditRecord
             DeleteAction::make(),
         ];
     }
+
+    protected function mutateFormDataBeforeSave(array $data): array
+    {
+        $data['remaining_budget'] =
+            ($data['budget'] ?? 0) - ($data['spent'] ?? 0);
+    
+        return $data;
+    }
 }

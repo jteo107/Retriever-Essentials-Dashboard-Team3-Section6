@@ -12,7 +12,10 @@ class StudentOrg extends Model
         'email',
         'OrgID',
         'attendance',
-        'department'
+        'department',
+        'budget',
+        'remaining_budget',
+        'spent',
     ];
 
     protected $casts = [
@@ -20,7 +23,10 @@ class StudentOrg extends Model
         'email' => 'string',
         'OrgID' => 'string',
         'attendance' => 'integer',
-        'department' => 'string'
+        'department' => 'string',
+        'budget' => 'decimal:2',
+        'remaining_budget' => 'decimal:2',
+        'spent' => 'decimal:2',
     ];
 
     public function students(): BelongsToMany
