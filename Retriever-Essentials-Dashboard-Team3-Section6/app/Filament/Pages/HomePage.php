@@ -26,6 +26,9 @@ class HomePage extends BaseDashboard
 
     protected static ?string $title = 'Retriever Essentials Dashboard Homepage';
 
+    // Sidebar label; the page title above is still used for the navbar heading and browser tab.
+    protected static ?string $navigationLabel = 'Home';
+
     /**
      * Dashboard sections for the toggle in the top navbar, and the widgets in each.
      * The toggle itself is resources/views/filament/dashboard-section-toggle.blade.php.
