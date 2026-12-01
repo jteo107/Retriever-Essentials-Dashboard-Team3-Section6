@@ -1,41 +1,41 @@
-OrgID,name,email,attendance,department
-ORG-001,"Chess Club",chess.club@example.com,21,Engineering
-ORG-002,"Robotics Club",robotics.club@example.com,53,Engineering
-ORG-003,"Film Society",film.society@example.com,28,Athletics
-ORG-004,"Debate Team",debate.team@example.com,26,"Information Technology"
-ORG-005,"Hiking Club",hiking.club@example.com,155,Athletics
-ORG-006,"Photography Club",photography.club@example.com,128,Business
-ORG-007,"Ski & Snowboard Club",ski.snowboard.club@example.com,22,"Arts & Sciences"
-ORG-008,"Cooking Club",cooking.club@example.com,93,"Information Technology"
-ORG-009,"Anime Society",anime.society@example.com,47,"Information Technology"
-ORG-010,"Dance Team",dance.team@example.com,55,Business
-ORG-011,"Entrepreneurship Club",entrepreneurship.club@example.com,112,"Information Technology"
-ORG-012,"Volunteer Corps",volunteer.corps@example.com,66,Athletics
-ORG-013,"Astronomy Club",astronomy.club@example.com,,"Student Life"
-ORG-014,"Gaming Guild",gaming.guild@example.com,136,Athletics
-ORG-015,"Poetry Slam",poetry.slam@example.com,178,Athletics
-ORG-016,"Model UN",model.un@example.com,40,"Student Life"
-ORG-017,"Ultimate Frisbee",ultimate.frisbee@example.com,123,Business
-ORG-018,"Yoga Collective",yoga.collective@example.com,171,"Student Life"
-ORG-019,"Cybersecurity Club",cybersecurity.club@example.com,137,"Health Sciences"
-ORG-020,"Finance Association",finance.association@example.com,59,"Student Life"
-ORG-021,"Pre-Med Society",pre.med.society@example.com,183,Business
-ORG-022,"Women in Engineering",women.in.engineering@example.com,62,Business
-ORG-023,"Black Student Union",black.student.union@example.com,171,Business
-ORG-024,"Latinx Student Association",latinx.student.association@example.com,196,Engineering
-ORG-025,"Asian American Student Association",asian.american.student.association@example.com,75,"Health Sciences"
-ORG-026,"Society of Physics Students",society.of.physics.students@example.com,56,"Arts & Sciences"
-ORG-027,"Environmental Action",environmental.action@example.com,181,"Information Technology"
-ORG-028,"Habitat for Humanity",habitat.for.humanity@example.com,,"Student Life"
-ORG-029,"Rock Climbing Club",rock.climbing.club@example.com,10,"Health Sciences"
-ORG-030,"Jazz Ensemble",jazz.ensemble@example.com,82,Business
-ORG-031,"Theater Troupe",theater.troupe@example.com,52,"Health Sciences"
-ORG-032,"Esports Club",esports.club@example.com,79,"Information Technology"
-ORG-033,"Math Circle",math.circle@example.com,,"Information Technology"
-ORG-034,"Pre-Law Society",pre.law.society@example.com,,"Health Sciences"
-ORG-035,"Data Science Club",data.science.club@example.com,,Engineering
-ORG-036,"Fencing Club",fencing.club@example.com,71,Engineering
-ORG-037,"Board Game Society",board.game.society@example.com,173,"Student Life"
-ORG-038,"Campus Radio",campus.radio@example.com,77,Business
-ORG-039,"Mock Trial",mock.trial@example.com,197,Athletics
-ORG-040,"Sustainability Network",sustainability.network@example.com,133,Business
+OrgID,name,email,attendance,department,budget,remaining_budget,spent
+ORG-001,"Chess Club",chess.club@example.com,53,Engineering,7272.00,3033.00,4239.00
+ORG-002,"Robotics Club",robotics.club@example.com,26,"Information Technology",13399.00,2004.00,11395.00
+ORG-003,"Film Society",film.society@example.com,128,Business,10921.00,3597.00,7324.00
+ORG-004,"Debate Team",debate.team@example.com,93,"Information Technology",3870.00,2668.00,1202.00
+ORG-005,"Hiking Club",hiking.club@example.com,55,Business,7048.00,5275.00,1773.00
+ORG-006,"Photography Club",photography.club@example.com,66,Athletics,2612.00,1812.00,800.00
+ORG-007,"Ski & Snowboard Club",ski.snowboard.club@example.com,73,Business,508.00,307.00,201.00
+ORG-008,"Cooking Club",cooking.club@example.com,,"Student Life",16608.00,4083.00,12525.00
+ORG-009,"Anime Society",anime.society@example.com,171,"Student Life",11417.00,10589.00,828.00
+ORG-010,"Dance Team",dance.team@example.com,59,"Student Life",7612.00,1827.00,5785.00
+ORG-011,"Entrepreneurship Club",entrepreneurship.club@example.com,62,Business,14103.00,13058.00,1045.00
+ORG-012,"Volunteer Corps",volunteer.corps@example.com,196,Engineering,9987.00,5855.00,4132.00
+ORG-013,"Astronomy Club",astronomy.club@example.com,56,"Arts & Sciences",6641.00,2155.00,4486.00
+ORG-014,"Gaming Guild",gaming.guild@example.com,,"Student Life",17437.00,15585.00,1852.00
+ORG-015,"Poetry Slam",poetry.slam@example.com,82,Business,1883.00,1406.00,477.00
+ORG-016,"Model UN",model.un@example.com,79,"Information Technology",12323.00,9863.00,2460.00
+ORG-017,"Ultimate Frisbee",ultimate.frisbee@example.com,91,Engineering,17302.00,5801.00,11501.00
+ORG-018,"Yoga Collective",yoga.collective@example.com,173,"Student Life",12974.00,6718.00,6256.00
+ORG-019,"Cybersecurity Club",cybersecurity.club@example.com,197,Athletics,7879.00,910.00,6969.00
+ORG-020,"Finance Association",finance.association@example.com,58,Athletics,19824.00,5620.00,14204.00
+ORG-021,"Pre-Med Society",pre.med.society@example.com,71,"Information Technology",10392.00,1749.00,8643.00
+ORG-022,"Women in Engineering",women.in.engineering@example.com,,"Arts & Sciences",11177.00,3326.00,7851.00
+ORG-023,"Black Student Union",black.student.union@example.com,135,"Arts & Sciences",2953.00,145.00,2808.00
+ORG-024,"Latinx Student Association",latinx.student.association@example.com,81,"Information Technology",16294.00,14541.00,1753.00
+ORG-025,"Asian American Student Association",asian.american.student.association@example.com,79,Business,7990.00,2757.00,5233.00
+ORG-026,"Society of Physics Students",society.of.physics.students@example.com,40,"Information Technology",11429.00,2166.00,9263.00
+ORG-027,"Environmental Action",environmental.action@example.com,151,Athletics,994.00,69.00,925.00
+ORG-028,"Habitat for Humanity",habitat.for.humanity@example.com,177,"Health Sciences",5502.00,1922.00,3580.00
+ORG-029,"Rock Climbing Club",rock.climbing.club@example.com,88,Business,19506.00,13154.00,6352.00
+ORG-030,"Jazz Ensemble",jazz.ensemble@example.com,180,Business,,,
+ORG-031,"Theater Troupe",theater.troupe@example.com,44,"Arts & Sciences",15158.00,14357.00,801.00
+ORG-032,"Esports Club",esports.club@example.com,187,Business,5032.00,2417.00,2615.00
+ORG-033,"Math Circle",math.circle@example.com,192,"Student Life",16237.00,15477.00,760.00
+ORG-034,"Pre-Law Society",pre.law.society@example.com,114,"Information Technology",14620.00,12138.00,2482.00
+ORG-035,"Data Science Club",data.science.club@example.com,196,"Information Technology",4098.00,3521.00,577.00
+ORG-036,"Fencing Club",fencing.club@example.com,67,Engineering,2446.00,1148.00,1298.00
+ORG-037,"Board Game Society",board.game.society@example.com,194,"Student Life",17969.00,1979.00,15990.00
+ORG-038,"Campus Radio",campus.radio@example.com,57,Engineering,7557.00,3692.00,3865.00
+ORG-039,"Mock Trial",mock.trial@example.com,165,"Information Technology",7227.00,1802.00,5425.00
+ORG-040,"Sustainability Network",sustainability.network@example.com,82,"Student Life",16950.00,3172.00,13778.00

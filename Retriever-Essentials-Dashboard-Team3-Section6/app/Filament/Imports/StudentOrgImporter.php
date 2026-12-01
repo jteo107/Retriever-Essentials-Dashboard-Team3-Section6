@@ -29,6 +29,15 @@ class StudentOrgImporter extends Importer
                 ->rules(['nullable', 'integer', 'min:0']),
             ImportColumn::make('department')
                 ->rules(['nullable', 'max:255']),
+            ImportColumn::make('budget')
+                ->numeric()
+                ->rules(['nullable', 'numeric', 'min:0']),
+            ImportColumn::make('remaining_budget')
+                ->numeric()
+                ->rules(['nullable', 'numeric']),
+            ImportColumn::make('spent')
+                ->numeric()
+                ->rules(['nullable', 'numeric', 'min:0']),
         ];
     }
 

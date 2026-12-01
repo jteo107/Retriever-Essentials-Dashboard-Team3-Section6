@@ -1,21 +1,21 @@
-office_id,name,email,office_head
-OFF-001,"Student Affairs",student.affairs@example.com,"Ivy Martinez"
-OFF-002,"Financial Aid",financial.aid@example.com,"Ivy Kim"
-OFF-003,"Career Center",career.center@example.com,"Mei Baker"
-OFF-004,Registrar,registrar@example.com,"Joy Ito"
-OFF-005,Admissions,admissions@example.com,"Andre Gupta"
-OFF-006,"Housing & Residential Life",housing.residential.life@example.com,"Alex Adams"
-OFF-007,"Campus Dining",campus.dining@example.com,"Victor Evans"
-OFF-008,"Counseling Center",counseling.center@example.com,"Tyler Gupta"
-OFF-009,"Disability Services",disability.services@example.com,"Jamal Lee"
-OFF-010,"International Student Services",international.student.services@example.com,"Ethan Ahmed"
-OFF-011,"Library Services",library.services@example.com,"Grace Cruz"
-OFF-012,"IT Help Desk",it.help.desk@example.com,"Ivy Webb"
-OFF-013,"Health Services",health.services@example.com,"Jamal Davis"
-OFF-014,"Campus Recreation",campus.recreation@example.com,"Jordan Johnson"
-OFF-015,"Veterans Services",veterans.services@example.com,"Rosa Hall"
-OFF-016,"Academic Advising",academic.advising@example.com,"Lucas Wilson"
-OFF-017,"Tutoring & Learning Center",tutoring.learning.center@example.com,"Mei Wilson"
-OFF-018,"Student Conduct",student.conduct@example.com,"Omar Wilson"
-OFF-019,"Campus Safety",campus.safety@example.com,"Ethan Wilson"
-OFF-020,"Orientation & First-Year Programs",orientation.first.year.programs@example.com,"Amara Hughes"
+office_id,name,email,office_head,budget,remaining_budget,spent
+OFF-001,"Student Affairs",student.affairs@example.com,"Alex Brown",1897125.00,1880702.00,16423.00
+OFF-002,"Financial Aid",financial.aid@example.com,"Grace Singh",401496.00,203596.00,197900.00
+OFF-003,"Career Center",career.center@example.com,"Nina Kim",1462556.00,654960.00,807596.00
+OFF-004,Registrar,registrar@example.com,"Hannah Kaur",290916.00,214341.00,76575.00
+OFF-005,Admissions,admissions@example.com,"Grace Davis",1550241.00,937057.00,613184.00
+OFF-006,"Housing & Residential Life",housing.residential.life@example.com,"Fatima Adams",1100766.00,257336.00,843430.00
+OFF-007,"Campus Dining",campus.dining@example.com,"Liam Rivera",352853.00,175488.00,177365.00
+OFF-008,"Counseling Center",counseling.center@example.com,"Rosa Kaur",88640.00,69235.00,19405.00
+OFF-009,"Disability Services",disability.services@example.com,"Jordan Foster",1454060.00,23944.00,1430116.00
+OFF-010,"International Student Services",international.student.services@example.com,"Noah Scott",,,
+OFF-011,"Library Services",library.services@example.com,"Andre Hall",496647.00,437643.00,59004.00
+OFF-012,"IT Help Desk",it.help.desk@example.com,"Ella Moore",1476818.00,880449.00,596369.00
+OFF-013,"Health Services",health.services@example.com,"Miguel Hall",,,
+OFF-014,"Campus Recreation",campus.recreation@example.com,"Leila Davis",1216194.00,21108.00,1195086.00
+OFF-015,"Veterans Services",veterans.services@example.com,"Victor Clark",1878984.00,590577.00,1288407.00
+OFF-016,"Academic Advising",academic.advising@example.com,"Nina Rivera",1985582.00,1404457.00,581125.00
+OFF-017,"Tutoring & Learning Center",tutoring.learning.center@example.com,"Aisha Ahmed",969696.00,726921.00,242775.00
+OFF-018,"Student Conduct",student.conduct@example.com,"Joy Singh",655818.00,550370.00,105448.00
+OFF-019,"Campus Safety",campus.safety@example.com,"Hannah Tran",1421068.00,606903.00,814165.00
+OFF-020,"Orientation & First-Year Programs",orientation.first.year.programs@example.com,"Miguel Khan",1391229.00,1226501.00,164728.00

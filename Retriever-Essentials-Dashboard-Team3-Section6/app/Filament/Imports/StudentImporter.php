@@ -47,7 +47,8 @@ class StudentImporter extends Importer
                 ->rules(['required', 'boolean']),
             ImportColumn::make('student_class')
                 ->requiredMapping()
-                ->rules(['required', 'max:255']),
+                ->castStateUsing(fn (?string $state): ?string => filled($state) ? strtolower(trim($state)) : null)
+                ->rules(['required', 'in:freshman,sophomore,junior,senior']),
             ImportColumn::make('organizations')
                 ->fillRecordUsing(fn () => null) // not a real column; handled in afterSave()
                 ->rules(['nullable']),

@@ -33,6 +33,10 @@ class ServiceImporter extends Importer
                 ->numeric()
                 ->rules(['required', 'numeric']),
             ImportColumn::make('notes'),
+            ImportColumn::make('start_date')
+                ->rules(['nullable', 'date']),
+            ImportColumn::make('end_date')
+                ->rules(['nullable', 'date', 'after_or_equal:start_date']),
         ];
     }
 

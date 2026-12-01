@@ -38,9 +38,10 @@ class StudentInfolist
                     ->boolean(),
                 IconEntry::make('international')
                     ->boolean(),
-                IconEntry::make('student_class')
-                    ->boolean()
-                    ->placeholder('-'),
+                TextEntry::make('student_class')
+                ->label('Student Class')
+                ->formatStateUsing(fn (?string $state): string => ucfirst((string) $state))
+                ->placeholder('-'),
             ]);
     }
 }

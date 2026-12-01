@@ -1,31 +1,31 @@
-service_id,name,category,students_served,operating_cost,notes
-SVC-001,"Food Pantry",Food,689,24952.52,"Funded by student fees"
-SVC-002,"Meal Swipe Share",Food,1451,108248.90,"Open weekdays"
-SVC-003,"Tutoring Center",Academic,354,26726.41,
-SVC-004,"Writing Lab",Academic,879,90535.99,"Walk-ins welcome, appointments preferred"
-SVC-005,"Math Help Desk",Academic,890,135211.36,"Expanded hours during finals"
-SVC-006,"Study Skills Workshops",Academic,527,55459.40,"Open weekdays"
-SVC-007,Counseling,Wellness,55,77098.08,"Expanded hours during finals"
-SVC-008,"Peer Support Line",Wellness,1280,42600.91,"Walk-ins welcome, appointments preferred"
-SVC-009,"Wellness Coaching",Wellness,402,100857.62,
-SVC-010,"Fitness Classes",Wellness,88,118860.04,"Funded by student fees"
-SVC-011,"Emergency Grants",Financial,164,27771.06,"Partnership with local nonprofit"
-SVC-012,"Textbook Lending Library",Financial,407,21754.84,"Partnership with local nonprofit"
-SVC-013,"Budgeting Workshops",Financial,551,146571.47,"Walk-ins welcome, appointments preferred"
-SVC-014,"Scholarship Search Help",Financial,39,44611.78,
-SVC-015,"Housing Assistance",Housing,819,22427.24,"Open weekdays"
-SVC-016,"Roommate Mediation",Housing,1406,65654.48,"Walk-ins welcome, appointments preferred"
-SVC-017,"Resume Review",Career,477,17349.32,"Expanded hours during finals"
-SVC-018,"Mock Interviews",Career,1058,103654.76,"Partnership with local nonprofit"
-SVC-019,"Job Fair",Career,52,43268.56,
-SVC-020,"Internship Placement",Career,713,91579.45,"Partnership with local nonprofit"
-SVC-021,"Laptop Loan Program",Technology,242,109127.02,"Funded by student fees"
-SVC-022,"Wi-Fi Hotspot Loans",Technology,673,115595.93,
-SVC-023,"Software Licensing",Technology,22,73403.79,
-SVC-024,"Campus Shuttle",Transportation,1494,115247.74,"Partnership with local nonprofit"
-SVC-025,"Bike Share",Transportation,685,126497.96,"Partnership with local nonprofit"
-SVC-026,"Late-Night Ride Service",Transportation,168,146200.60,"Expanded hours during finals"
-SVC-027,"Childcare Support",Wellness,909,145274.89,"Walk-ins welcome, appointments preferred"
-SVC-028,"Legal Aid Clinic",Financial,918,8290.06,"Walk-ins welcome, appointments preferred"
-SVC-029,"Language Exchange",Academic,64,95276.80,"Partnership with local nonprofit"
-SVC-030,"Accessibility Accommodations",Academic,1070,86615.54,"Funded by student fees"
+service_id,name,category,students_served,operating_cost,notes,start_date,end_date
+SVC-001,"Food Pantry",food,611,20473.30,"Open weekdays",2026-08-24,2026-12-18
+SVC-002,"Meal Swipe Share",food,1456,45449.33,"Partnership with local nonprofit",2026-08-24,2026-12-18
+SVC-003,"Emergency Snack Shelf",food,1166,108002.24,"Open weekdays",2026-08-24,2026-12-18
+SVC-004,"Community Fridge",food,1058,5782.16,"Open weekdays",2026-08-24,2026-12-18
+SVC-005,"Hygiene Closet",hygiene,1495,78488.15,"Partnership with local nonprofit",2026-08-24,2026-12-18
+SVC-006,"Menstrual Product Program",hygiene,1421,90497.20,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-007,"Laundry Vouchers",hygiene,1404,85414.08,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-008,"Toiletry Kits",hygiene,1245,84384.41,"Funded by student fees",2026-08-24,2026-12-18
+SVC-009,"Professional Clothing Closet",clothing,406,13240.98,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-010,"Winter Coat Drive",clothing,638,118750.24,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-011,"Free Thrift Shop",clothing,1135,91602.36,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-012,"Graduation Regalia Loans",clothing,811,109076.19,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-013,"Textbook Lending Library",school_supplies,262,125753.53,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-014,"Calculator Loan Program",school_supplies,249,22791.21,"Funded by student fees",2026-08-24,2026-12-18
+SVC-015,"Free Notebook & Pen Stations",school_supplies,57,129660.54,,2026-08-24,2026-12-18
+SVC-016,"Lab Supply Fund",school_supplies,378,57071.82,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-017,"Emergency Grants",financial,1368,103573.14,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-018,"Gas Card Program",financial,571,86611.94,"Funded by student fees",2026-08-24,2026-12-18
+SVC-019,"Rent Assistance Fund",financial,1302,37763.79,"Open weekdays",2026-08-24,2026-12-18
+SVC-020,"Textbook Stipends",financial,1448,117968.83,,2026-08-24,2026-12-18
+SVC-021,"Transit Pass Subsidy",financial,1019,22998.78,"Partnership with local nonprofit",2026-08-24,2026-12-18
+SVC-022,"Laptop Loan Program",other,485,145836.44,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-023,"Bike Repair Station",other,587,33070.81,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-024,"Legal Aid Clinic",other,1345,146112.02,,2026-08-24,2026-12-18
+SVC-025,"Wi-Fi Hotspot Loans",other,1488,127547.05,"Open weekdays",2026-08-24,2026-12-18
+SVC-026,"Late-Night Ride Service",other,1251,149846.54,"Walk-ins welcome, appointments preferred",2026-08-24,2026-12-18
+SVC-027,"Childcare Support",other,76,135446.26,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-028,"Language Exchange",other,68,109212.65,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-029,"Peer Mentoring",other,806,19479.19,"Expanded hours during finals",2026-08-24,2026-12-18
+SVC-030,"Accessibility Accommodations",other,278,86847.36,"Partnership with local nonprofit",2026-08-24,2026-12-18

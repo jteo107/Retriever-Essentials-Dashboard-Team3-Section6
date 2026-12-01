@@ -19,6 +19,7 @@ class Service extends Model
     ];
 
     protected $fillable = [
+        'service_id',
         'name',
         'category',
         'students_served',

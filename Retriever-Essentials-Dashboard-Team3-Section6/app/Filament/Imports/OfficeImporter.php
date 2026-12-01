@@ -27,6 +27,15 @@ class OfficeImporter extends Importer
             ImportColumn::make('office_head')
                 ->requiredMapping()
                 ->rules(['required', 'max:255']),
+            ImportColumn::make('budget')
+                ->numeric()
+                ->rules(['nullable', 'numeric', 'min:0']),
+            ImportColumn::make('remaining_budget')
+                ->numeric()
+                ->rules(['nullable', 'numeric']),
+            ImportColumn::make('spent')
+                ->numeric()
+                ->rules(['nullable', 'numeric', 'min:0']),
         ];
     }
 
