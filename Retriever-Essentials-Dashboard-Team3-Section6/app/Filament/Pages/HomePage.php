@@ -14,6 +14,8 @@ use App\Filament\Widgets\StudentsByClassChart;
 use App\Filament\Widgets\StudentsByMajorChart;
 use App\Filament\Widgets\StudentsServedByCategoryChart;
 use App\Filament\Widgets\TotalStudentsWidget;
+use App\Filament\Resources\Offices\Widgets\OfficeStatsOverview;
+use App\Filament\Resources\StudentOrgs\Widgets\StudentOrgBudgetOverview;
 use Filament\Pages\Dashboard as BaseDashboard;
 use Filament\Pages\Dashboard\Concerns\HasFilters;
 use Filament\Schemas\Components\View;
@@ -52,7 +54,15 @@ class HomePage extends BaseDashboard
             'icon' => 'heroicon-o-building-library',
             'rows' => [
                 [StudentOrgStatsOverview::class],
+                [StudentOrgBudgetOverview::class],
                 [StudentOrgMembersChart::class, StudentOrgsByDepartmentChart::class, StudentOrgEventAttendanceChart::class],
+            ],
+        ],
+        'offices' => [
+            'label' => 'Offices',
+            'icon' => 'heroicon-o-building-office-2',
+            'rows' => [
+                [OfficeStatsOverview::class],
             ],
         ],
         'services' => [
