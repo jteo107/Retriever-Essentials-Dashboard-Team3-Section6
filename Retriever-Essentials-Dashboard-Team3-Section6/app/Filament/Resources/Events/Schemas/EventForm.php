@@ -26,7 +26,15 @@ class EventForm
                 TextInput::make('attendance')
                     ->numeric(),
                 Select::make('student_org_id')
+                    ->label('Student Organization')
                     ->relationship('studentOrg', 'name'),
+                TextInput::make('cost')
+                    ->label('Event Cost')
+                    ->numeric()
+                    ->prefix('$')
+                    ->default(0)
+                    ->minValue(0)
+                    ->required(),
             ]);
     }
 }

@@ -54,6 +54,11 @@ class StudentOrgsTable
                     ->label('Remaining Budget')
                     ->money('USD')
                     ->toggleable(),
+                TextColumn::make('spent')
+                    ->sortable()
+                    ->label('Spent')
+                    ->money('USD')
+                    ->toggleable(),
             ])
             ->filters([
                 //
