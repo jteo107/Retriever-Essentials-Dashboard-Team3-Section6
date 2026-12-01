@@ -18,6 +18,7 @@ use Filament\Tables\Table;
 use App\Filament\Resources\StudentOrgs\RelationManagers\StudentsRelationManager;
 use App\Filament\Resources\Students\Widgets\StudentStatsOverview;
 use App\Filament\Resources\StudentOrgs\Widgets\StudentOrgBudgetOverview;
+use App\Filament\Resources\StudentOrgs\RelationManagers\EventsRelationManager;
 
 class StudentOrgResource extends Resource
 {
@@ -46,6 +47,7 @@ class StudentOrgResource extends Resource
     {
         return [
             StudentsRelationManager::class,
+            EventsRelationManager::class,
         ];
     }
 
