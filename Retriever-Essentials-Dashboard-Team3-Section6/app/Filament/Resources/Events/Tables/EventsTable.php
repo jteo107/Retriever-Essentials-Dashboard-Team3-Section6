@@ -49,6 +49,10 @@ class EventsTable
                     ->searchable()
                     ->wrap()
                     ->toggleable(),
+                TextColumn::make('cost')
+                    ->label('Cost')
+                    ->sortable()
+                    ->money(),
             ])
             ->filters([
                 //
