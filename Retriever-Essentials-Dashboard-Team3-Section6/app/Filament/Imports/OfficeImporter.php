@@ -46,6 +46,12 @@ class OfficeImporter extends Importer
         ]);
     }
 
+    protected function beforeSave(): void
+    {
+        $this->record->remaining_budget =
+            (float) $this->record->budget - (float) $this->record->spent;
+    }
+
     public static function getCompletedNotificationBody(Import $import): string
     {
         $body = 'Your office import has completed and ' . Number::format($import->successful_rows) . ' ' . str('row')->plural($import->successful_rows) . ' imported.';
