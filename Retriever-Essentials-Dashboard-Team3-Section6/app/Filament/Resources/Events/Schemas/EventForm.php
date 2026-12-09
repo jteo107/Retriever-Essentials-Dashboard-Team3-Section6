@@ -15,16 +15,21 @@ class EventForm
         return $schema
             ->components([
                 TextInput::make('name')
-                    ->required(),
+                    ->required()
+                    ->maxLength(255),
                 TextInput::make('event_id')
-                    ->required(),
+                    ->required()
+                    ->maxLength(255)
+                    ->unique(ignoreRecord: true),
                 Textarea::make('description')
                     ->columnSpanFull(),
                 DateTimePicker::make('event_date')
                     ->required(),
-                TextInput::make('location'),
+                TextInput::make('location')
+                    ->maxLength(255),
                 TextInput::make('attendance')
-                    ->numeric(),
+                    ->integer()
+                    ->minValue(0),
                 Select::make('student_org_id')
                     ->label('Student Organization')
                     ->relationship('studentOrg', 'name'),

@@ -20,6 +20,8 @@ use Filament\Pages\Dashboard as BaseDashboard;
 use Filament\Pages\Dashboard\Concerns\HasFilters;
 use Filament\Schemas\Components\View;
 use Filament\Schemas\Schema;
+use App\Filament\Widgets\EventStatsOverview;
+use App\Filament\Widgets\EventsOverTimeChart;
 
 class HomePage extends BaseDashboard
 {
@@ -71,6 +73,14 @@ class HomePage extends BaseDashboard
             'rows' => [
                 [ServiceStatsOverview::class],
                 [StudentsServedByCategoryChart::class, ServiceCostPerStudentChart::class],
+            ],
+        ],
+        'events' => [
+            'label' => 'Events',
+            'icon' => 'heroicon-o-calendar-days',
+            'rows' => [
+                [EventStatsOverview::class],
+                [EventsOverTimeChart::class],
             ],
         ],
     ];

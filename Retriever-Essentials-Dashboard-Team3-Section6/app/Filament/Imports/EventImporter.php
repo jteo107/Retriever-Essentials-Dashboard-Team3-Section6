@@ -31,6 +31,11 @@ class EventImporter extends Importer
             ImportColumn::make('attendance')
                 ->numeric()
                 ->rules(['nullable', 'integer', 'min:0']),
+            ImportColumn::make('cost')
+                ->numeric()
+                ->rules(['nullable', 'numeric', 'min:0'])
+                ->fillRecordUsing(fn (\App\Models\Event $record, ?string $state) =>
+                    $record->cost = filled($state) ? (float) $state : ($record->cost ?? 0)),
             ImportColumn::make('studentOrg')
                 ->relationship(resolveUsing: 'OrgID'),
         ];

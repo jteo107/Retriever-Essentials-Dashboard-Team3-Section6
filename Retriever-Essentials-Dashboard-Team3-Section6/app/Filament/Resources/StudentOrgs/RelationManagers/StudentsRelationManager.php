@@ -22,7 +22,7 @@ class StudentsRelationManager extends RelationManager
             ->columns([
                 Tables\Columns\TextColumn::make('name'),
                 Tables\Columns\TextColumn::make('email'),
-                Tables\Columns\TextColumn::make('student_id')
+                Tables\Columns\TextColumn::make('studentID')
                     ->label('Student ID'),
                 Tables\Columns\TextColumn::make('major'),
                 Tables\Columns\TextColumn::make('student_class')
